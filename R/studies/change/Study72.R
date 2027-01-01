@@ -1,0 +1,5 @@
+x <- list(A = c(2, 7), B = c(8, 3, 4))
+out <- vapply(x, max, numeric(1))
+print(out)
+print(typeof(out))
+print(names(out))

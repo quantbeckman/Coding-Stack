@@ -1,0 +1,5 @@
+side <- c("B", "B", "B", "S")
+fill <- c("Y", "Y", "N", "Y")
+n <- table(side, fill)
+p <- prop.table(n, margin = 2)
+print(round(p, 3))

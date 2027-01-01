@@ -1,0 +1,6 @@
+names_in <- c("A", "B", "C")
+symbol <- rep(names_in, each = 2)
+day <- rep(1:2, each = 3)
+key <- paste(day, symbol, sep = "-")
+print(key)
+print(anyDuplicated(key))

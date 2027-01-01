@@ -1,0 +1,5 @@
+a <- data.frame(id = "A", px = 100)
+b <- data.frame(id = "B", px = 102)
+z <- rbind(a, b["id"])
+print(dim(z))
+print(names(z))

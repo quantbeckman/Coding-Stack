@@ -1,0 +1,5 @@
+scores <- c(5, 2, 5, 1)
+places <- rank(-scores, ties.method = "average")
+print(scores)
+print(places)
+print(which(places == 1))

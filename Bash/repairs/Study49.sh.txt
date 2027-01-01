@@ -1,0 +1,7 @@
+size() {
+  echo 450
+  return nope
+}
+n=$(size)
+rc=$?
+printf '%d %d\n' "$n" "$rc"

@@ -1,0 +1,6 @@
+book <- new.env(parent = emptyenv())
+book$q <- 12
+other <- book
+other[[1]] <- 5
+print(book$q)
+print(other$q)

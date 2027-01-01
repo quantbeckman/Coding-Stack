@@ -1,0 +1,9 @@
+use std::ops::Sub;
+fn change<T>(first: T, last: T) -> T
+where T: Sub {
+    last - first
+}
+fn main() {
+    println!("{}", change(100, 103));
+    println!("{}", change(0.5, 0.75));
+}

@@ -1,0 +1,8 @@
+fn pay(cash: &mut i64, cost: i64) {
+    *cash -= cost;
+}
+fn main() {
+    let mut balance = 500;
+    pay(&balance, 120);
+    println!("{balance}");
+}

@@ -1,0 +1,15 @@
+CREATE TABLE bar (
+  symbol TEXT NOT NULL REFERENCES asset(symbol),
+  day TEXT NOT NULL,
+  px INTEGER NOT NULL CHECK (px > 0),
+  vol INTEGER CHECK (vol >= 0),
+  PRIMARY KEY (symbol, day)
+) STRICT;
+INSERT INTO bar(symbol, day, px, vol) VALUES
+  ('ALFA','2027-01-04',2500,100),
+  ('ALFA','2027-01-05',2550,NULL),
+  ('ALFA','2027-01-06',2525,0),
+  ('ALFA','2027-01-07',2600,300),
+  ('BETA','2027-01-04',5000,200),
+  ('BETA','2027-01-06',4900,400),
+  ('BETA','2027-01-07',4900,100);

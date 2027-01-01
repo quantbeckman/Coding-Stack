@@ -1,0 +1,6 @@
+file=ABC.tsv
+if [[ $file ==  ]]; then
+  echo eligible
+else
+  echo skipped
+fi

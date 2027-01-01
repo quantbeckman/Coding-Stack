@@ -1,0 +1,5 @@
+v <- c(1, NA_real_, 0 / 0, 1 / 0, -2)
+keep <- is.finite(v)
+print(keep)
+print(v[keep])
+print(mean(v[keep]))

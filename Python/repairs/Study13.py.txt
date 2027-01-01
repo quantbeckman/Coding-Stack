@@ -1,0 +1,4 @@
+ticker = "BRK.B.XNYS"
+name, venue = ticker.rsplit(".", 0)
+print(name)
+print(venue)

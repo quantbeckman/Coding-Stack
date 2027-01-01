@@ -1,0 +1,16 @@
+CREATE TABLE orders (
+  id INTEGER PRIMARY KEY,
+  symbol TEXT NOT NULL REFERENCES asset(symbol),
+  wanted INTEGER NOT NULL CHECK (wanted > 0),
+  ref INTEGER NOT NULL CHECK (ref > 0)
+) STRICT;
+CREATE TABLE fill (
+  ticket TEXT PRIMARY KEY,
+  oid INTEGER NOT NULL REFERENCES orders(id),
+  qty INTEGER NOT NULL CHECK (qty > 0),
+  px INTEGER NOT NULL CHECK (px > 0)
+) STRICT;
+INSERT INTO orders VALUES
+  (1,'ALFA',40,2550), (2,'BETA',20,4900);
+INSERT INTO fill VALUES
+  ('X',1,10,2548), ('Y',1,30,2555);

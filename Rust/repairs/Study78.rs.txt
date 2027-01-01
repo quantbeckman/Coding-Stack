@@ -1,0 +1,7 @@
+use std::sync::atomic::{AtomicUsize, Ordering};
+fn main() {
+    let count = AtomicUsize::new(7);
+    let before = count.fetch_add(3, Ordering::Relaxed);
+    let after = count.load();
+    println!("{before} {after}");
+}

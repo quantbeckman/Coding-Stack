@@ -1,0 +1,11 @@
+#include <iostream>
+#include <queue>
+#include <vector>
+#include <functional>
+int main() {
+    std::priority_queue<int> levels;
+    for (int p : {102, 99, 100}) levels.puhs(p);
+    std::cout << levels.top() << '\n';
+    levels.pop();
+    std::cout << levels.top() << '\n';
+}

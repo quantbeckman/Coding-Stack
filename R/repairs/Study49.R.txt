@@ -1,0 +1,5 @@
+x <- cbind(A = c(3, 5, 1),
+           B = c(8, 2, 7))
+out <- apply(x, 3, max)
+print(out)
+print(length(out))

@@ -1,0 +1,5 @@
+quote <- list(bid = 99, ask = 101)
+side <- "ask"
+chosen <- quote[[side, 2]]
+print(chosen)
+print(is.null(chosen))

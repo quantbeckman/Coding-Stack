@@ -1,0 +1,9 @@
+#include <iostream>
+#include <utility>
+std::pair<int, int> split(int q, int lot) {
+    return {q / lot, q % lot};
+}
+int main() {
+    auto [full] = split(125, 50);
+    std::cout << full << ' ' << left << '\n';
+}

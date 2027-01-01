@@ -1,0 +1,3 @@
+state=initial
+trap 'echo "$state"' NO_SIGNAL
+state=finished

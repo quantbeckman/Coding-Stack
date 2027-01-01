@@ -1,0 +1,6 @@
+fn main() {
+    let prices = [100_i64, 102, 99];
+    let index = 2;
+    let value = prices[index].copied();
+    println!("{value:?}");
+}

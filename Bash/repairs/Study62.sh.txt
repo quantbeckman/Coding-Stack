@@ -1,0 +1,4 @@
+mkdir -p batch
+shopt -u nullglobs
+paths=(batch/*.csv)
+printf 'count=%d\n' "${#paths[@]}"

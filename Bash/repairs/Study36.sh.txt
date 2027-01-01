@@ -1,0 +1,7 @@
+market=OPEN
+q=0
+if [[ $market == OPEN && $q -gt ]]; then
+  echo pass
+else
+  echo stop
+fi

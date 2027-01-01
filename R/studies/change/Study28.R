@@ -1,0 +1,5 @@
+rows <- c("id,qty", "A,20", "B,missing")
+d <- read.csv(text = rows, na.strings = "missing")
+print(typeof(d$qty))
+print(d$qty)
+print(sum(is.na(d$qty)))

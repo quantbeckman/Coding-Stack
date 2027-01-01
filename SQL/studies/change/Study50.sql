@@ -1,0 +1,9 @@
+CREATE TABLE book(q INTEGER);
+CREATE TABLE audit(delta INTEGER);
+INSERT INTO book VALUES (10), (20);
+CREATE TRIGGER log_qty AFTER UPDATE ON book
+BEGIN
+  INSERT INTO audit VALUES (NEW.q - OLD.q);
+END;
+UPDATE book SET q = 20;
+SELECT count(*), sum(delta) FROM audit;

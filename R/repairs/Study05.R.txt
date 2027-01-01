@@ -1,0 +1,6 @@
+q <- 227
+lot <- 100
+whole <- q %/% lots
+rest <- q %% lot
+print(c(whole, rest))
+print(whole * lot + rest)

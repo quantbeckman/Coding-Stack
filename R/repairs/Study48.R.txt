@@ -1,0 +1,5 @@
+x <- matrix(11:19, nrow = 3)
+ij <- rbind(c(1, 9), c(3, 1))
+out <- x[ij]
+print(out)
+print(length(out))

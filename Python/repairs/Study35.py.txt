@@ -1,0 +1,3 @@
+p = [20, 21, 19]
+for row, value in enumerate(p, begin=1):
+    print(row, value)

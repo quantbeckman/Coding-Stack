@@ -1,0 +1,2 @@
+label='move 4%'
+printf '%s | %w%%\n' "$label" 7

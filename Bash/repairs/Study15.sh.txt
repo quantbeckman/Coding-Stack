@@ -1,0 +1,2 @@
+code=ABCUSD
+printf '%s\n' "${code:!}"

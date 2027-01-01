@@ -1,0 +1,5 @@
+id <- c("ESZ27", "MESH28")
+end <- nchar(id)
+month <- substr(id, end - 2, end - 2)
+print(month)
+print(substr(id, end - 1, end))

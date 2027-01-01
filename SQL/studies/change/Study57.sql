@@ -1,0 +1,8 @@
+WITH p(k, px) AS (
+  VALUES (1, 100), (2, 102), (3, 98), (4, 102)
+)
+SELECT k, px, avg(px) OVER (
+  ORDER BY k
+  ROWS BETWEEN 2 PRECEDING AND 1 PRECEDING
+) AS m
+FROM p ORDER BY k;

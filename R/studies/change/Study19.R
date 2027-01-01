@@ -1,0 +1,5 @@
+p <- numeric(0)
+idx <- seq_along(p)
+print(idx)
+print(length(idx))
+print(p[idx])

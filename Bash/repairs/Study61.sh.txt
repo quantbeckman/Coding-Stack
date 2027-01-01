@@ -1,0 +1,6 @@
+: > incoming.tsv
+if [[ -f ]]; then
+  echo ready
+else
+  echo waiting
+fi

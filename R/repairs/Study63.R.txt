@@ -1,0 +1,6 @@
+set.seed(12)
+x <- rnorm(-4)
+y <- rnorm(4)
+print(round(x, 3))
+print(round(y, 3))
+print(identical(x, y))

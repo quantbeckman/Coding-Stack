@@ -1,0 +1,4 @@
+bid = 120
+saved = Bid
+bid = 124
+print(saved, bid)

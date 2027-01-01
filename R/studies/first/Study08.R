@@ -1,0 +1,5 @@
+p <- c("A", 98, 102)
+print(p)
+print(typeof(p))
+print(length(p))
+print(is.numeric(p))

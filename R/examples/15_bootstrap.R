@@ -1,0 +1,11 @@
+r <- c(-0.03, 0.02, 0.01, 0.005, -0.01, 0.02)
+n <- length(r)
+set.seed(8)
+b <- replicate(4000, {
+  i <- sample.int(n, size = n, replace = TRUE)
+  mean(r[i])
+})
+print(mean(r))
+print(sd(b))
+print(quantile(b, c(0.025, 0.975)))
+print(length(unique(round(b, 10))))

@@ -1,0 +1,5 @@
+p <- numeric(0)
+idx <- 1:length(p)
+print(idx)
+print(length(idx))
+print(p[idx])

@@ -1,0 +1,6 @@
+fn main() {
+    let fills = [240_u8, 12, 3];
+    let sum = fills.into_iter()
+        .try_fold(0_u8, |n, q| n + q);
+    println!("{sum:?}");
+}

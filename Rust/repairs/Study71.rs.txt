@@ -1,0 +1,8 @@
+use std::io::{Cursor};
+fn main() {
+    let source = Cursor::new(b"100\n104\n");
+    for line in source.lines() {
+        let text = line.expect("Read failed");
+        println!("[{text}]");
+    }
+}

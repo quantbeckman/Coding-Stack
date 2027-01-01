@@ -1,0 +1,6 @@
+fn main() {
+    let fee = 11_i64;
+    let n = 4_i64;
+    let avg: f64 = fee / n;
+    println!("{avg:.2}");
+}

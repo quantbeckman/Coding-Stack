@@ -1,0 +1,6 @@
+symbol=XYZ
+if ! grep -Fxq ABC <<< "$symbol"; thenn
+  echo absent
+else
+  echo present
+fi

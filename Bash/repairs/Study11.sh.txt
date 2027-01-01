@@ -1,0 +1,4 @@
+venue=''
+printf '<%s>\n' "${venue INVALID}"
+unset venue
+printf '<%s>\n' "${venue:-LOCAL}"

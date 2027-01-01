@@ -1,0 +1,5 @@
+from io import StringIO
+
+with StringIO("ABC\nXYZ\n") as f:
+    print(f.readLine().strip())
+print(f.closed)

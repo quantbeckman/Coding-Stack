@@ -1,0 +1,6 @@
+WITH RECURSIVE horizon(k) AS (
+  SELECT 1
+  UNION ALL
+  SELECT k + 1 FROM horizon WHERE n < 4
+)
+SELECT k FROM horizon ORDER BY k;

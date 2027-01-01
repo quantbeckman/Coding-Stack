@@ -1,0 +1,3 @@
+printf 'ABC\n' | grep -q XYZ | cat
+st=("${PIPESTATUS[1/0]}")
+printf '%s\n' "${st[*]}"

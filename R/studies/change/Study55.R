@@ -1,0 +1,5 @@
+p <- c(100, 103, 101, 105, 107)
+move <- diff(p, lag = 2)
+print(move)
+print(length(move))
+print(sum(move))

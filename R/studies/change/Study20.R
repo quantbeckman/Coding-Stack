@@ -1,0 +1,5 @@
+held <- c("B", "A", "C")
+feed <- c("A", "B", "A")
+out <- match(held, feed)
+print(out)
+print(typeof(out))

@@ -1,0 +1,6 @@
+price <- 25
+shares <- 12
+bill <- price * shares
+price <- 26
+print(price)
+print(bill)

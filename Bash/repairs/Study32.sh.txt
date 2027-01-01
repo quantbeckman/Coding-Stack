@@ -1,0 +1,6 @@
+q=0
+if [[ -n ]]; then
+  echo supplied
+else
+  echo empty
+fi

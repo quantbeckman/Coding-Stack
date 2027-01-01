@@ -1,0 +1,5 @@
+r <- c(0.01, 0.02, -0.01, 0)
+desk <- c("A", "B", "A", "B")
+by_desk <- split(r, desk)
+print(lengths(by_desk))
+print(vapply(by_desk, sum, numeric(1)))
