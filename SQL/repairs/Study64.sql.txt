@@ -1,6 +1,0 @@
-WITH feed(stamp) AS (
-  VALUES (1700000000000)
-)
-SELECT stamps,
-   coalesce(datetime(stamp, 'unixepoch'), 'bad')
-FROM feed;

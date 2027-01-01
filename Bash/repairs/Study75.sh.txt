@@ -1,8 +1,0 @@
-( exit 3 ) &
-first=$!
-( exit 0 ) &
-second=$!
-wait not_a_pid
-rc=$?
-wait "$second"
-echo "$rc $?"

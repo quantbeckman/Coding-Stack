@@ -1,3 +1,0 @@
-seq = 37
-tag = f"T{seq:06fX}"
-print(tag, len(tag))

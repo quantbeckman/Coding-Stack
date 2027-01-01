@@ -1,5 +1,0 @@
-s <- matrix(c(4, 1, 1, 9), nrow = 2)
-w <- c(0.5, -0.5)
-v <- drop(t(w) %*% s %*% w)
-print(v)
-print(round(sqrt(v), 4))

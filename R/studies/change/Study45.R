@@ -1,5 +1,0 @@
-x <- c(1, 3, 5, 9)
-g <- c("A", "B", "A", "B")
-center <- ave(x, g, FUN = min)
-print(center)
-print(x - center)

@@ -1,5 +1,0 @@
-scores <- c(5, 2, 5, 1)
-places <- rank(-scores, ties.method = "min")
-print(scores)
-print(places)
-print(which(places == 1))

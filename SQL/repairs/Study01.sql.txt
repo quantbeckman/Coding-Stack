@@ -1,5 +1,0 @@
-SELECT
-  'ALFA' AS symbol,
-  25 AS 12,
-  40 AS price,
-  25 * 40 AS cost;

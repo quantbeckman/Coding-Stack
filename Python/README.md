@@ -1,73 +1,56 @@
-# Python | Prototyping
+# Python
 
-Use this [companion folder](https://github.com/quantbeckman/Coding-Stack/tree/main/Python) with *How to read this book* on page 11. The paths in the book start here. Extract the archive before you run the programs. Work on a copy so you can repeat a calculation with the original inputs.
+Open [the notebook](00_Python.ipynb) in Jupyter. You need Python 3.11 or later. The opening example on page 16 uses [trade.py](trade.py).
 
-* [Study index](studies/README.md) links all 80 sections to their programs, revisions and diagnostic examples.
-* [Worked solutions](solutions.md) covers the 201 study, review and workshop questions.
-* [Examples](examples/) contains the introductory files and the chapter workshops. The table below lists them in reading order.
-
-[Chapter 1](studies/README.md#chapter-1) · [Chapter 2](studies/README.md#chapter-2) · [Chapter 3](studies/README.md#chapter-3) · [Chapter 4](studies/README.md#chapter-4) · [Chapter 5](studies/README.md#chapter-5) · [Chapter 6](studies/README.md#chapter-6) · [Chapter 7](studies/README.md#chapter-7) · [Chapter 8](studies/README.md#chapter-8)
-
-## Run the introductory example
-
-Open a terminal in `examples` after extracting this archive.
-
-`python3 trade.py` prints `15.0`. Use Python 3.11 or later. Two later examples require NumPy and pandas.
-
-Run the scripts from a terminal or use a fresh notebook. Keep the files that import each other together in `examples`. Set up the environment for `vectors.py` and `sessions.py` in this same directory as shown in Section 9.15.
-
-## Run an independent study
-
-Open a terminal in a clean working copy of `studies/first`. Use these commands for the first file of each type. Change the file number as shown on the page.
+To run [Section 1.1](Study01.py) from page 19, open a terminal in this folder and enter the command below.
 
 ```sh
 python3 Study01.py
 ```
 
-Windows users with the Python launcher can type `py Study01.py`. If you prefer a notebook, paste the program into an empty cell. Restart the runtime before changing studies so old names cannot affect a new result. Study 79 uses `asyncio.run` and works as printed in a script. Inside a notebook with an active event loop, use `await` on the same coroutine.
+The final line in Study 79 uses `await main()` in Jupyter. Run the file as printed from a terminal, where `asyncio.run(main())` starts the event loop.
 
-* `studies/first` holds 80 original programs. Run each one in its own fresh session.
-* `studies/change` contains 80 complete solutions with the same names. Run these from their own folder. Discard local files created by one run before repeating it.
-* `repairs` contains 80 deliberately damaged programs saved as plain text for inspection. Each differs from the original in one line. The error belongs to the original study, even when the solution above it uses different code.
+## Chapters 1 to 8
 
-All demonstrations use local teaching inputs. Work in a disposable copy instead of a folder with business data. Diagnostics, whitespace, numerical precision and library output can vary across toolchains. Scripts that exercise failure handling may return a nonzero status.
+The name above each listing is the file to open. Edit a copy, then check the next page of the book for the solution.
 
-## Check the project
+| Chapter | First page | First script |
+|---|---:|---|
+| 1. Names, types and operators | 19 | [Study01.py](Study01.py) |
+| 2. Strings and numeric formats | 42 | [Study11.py](Study11.py) |
+| 3. Lists, dictionaries and sets | 65 | [Study21.py](Study21.py) |
+| 4. Conditions and loops | 88 | [Study31.py](Study31.py) |
+| 5. Functions, arguments and scope | 111 | [Study41.py](Study41.py) |
+| 6. Comprehensions and iterators | 134 | [Study51.py](Study51.py) |
+| 7. Classes and special methods | 157 | [Study61.py](Study61.py) |
+| 8. Exceptions, I/O and concurrency | 180 | [Study71.py](Study71.py) |
 
-Open a terminal in `examples`.
+## Chapter 9
 
-Run `python3 -m unittest test_pnl` and `python3 check_replay.py` from the same directory as the modules they import.
+Keep the modules beside the scripts that import them. Sections 9.15 and 9.16 use NumPy and pandas. Section 9.15 gives the installation commands. Run `python3 -m unittest test_pnl` to check the calculation, then `python3 check_replay.py` after the replay exercise.
 
-## Files in reading order
+| Section | Page | File |
+|---|---:|---|
+| 9.1 | 202 | [lots.py](lots.py) |
+| 9.2 | 203 | [parse.py](parse.py) |
+| 9.3 | 205 | [decision.py](decision.py) |
+| 9.4 | 206 | [closes.py](closes.py) |
+| 9.5 | 207 | [returns.py](returns.py) |
+| 9.6 | 209 | [breach.py](breach.py) |
+| 9.7 | 210 | [positions.py](positions.py) |
+| 9.8 | 211 | [measure.py](measure.py) |
+| 9.9 | 213 | [pairing.py](pairing.py) |
+| 9.10 | 214 | [quality.py](quality.py) |
+| 9.11 | 215 | [clock.py](clock.py) |
+| 9.12 | 216 | [ledger.py](ledger.py) |
+| 9.13 | 218 | [window.py](window.py) |
+| 9.14 | 219 | [pnl.py](pnl.py) · [test_pnl.py](test_pnl.py) |
+| 9.15 | 221 | [vectors.py](vectors.py) |
+| 9.16 | 222 | [sessions.py](sessions.py) |
+| 9.17 | 223 | [replay.py](replay.py) |
+| 9.18 | 225 | [check_replay.py](check_replay.py) |
+| 9.19 | 226 | [feed.py](feed.py) |
+| 9.20 | 227 | [shortfall.py](shortfall.py) |
+| 9.21 | 229 | See the book |
 
-| Section | Page | Topic | Files |
-|---|---:|---|---|
-| Setup | 16 | First program | [trade.py](examples/trade.py) |
-| 9.1 | 202 | Integer arithmetic with divmod() | [lots.py](examples/lots.py) |
-| 9.2 | 204 | String methods and Decimal conversion | [parse.py](examples/parse.py) |
-| 9.3 | 205 | Boolean expressions and None | [decision.py](examples/decision.py) |
-| 9.4 | 206 | List slicing, copying and aliasing | [closes.py](examples/closes.py) |
-| 9.5 | 208 | Iteration with range() and for | [returns.py](examples/returns.py) |
-| 9.6 | 209 | Nested tests and loop termination | [breach.py](examples/breach.py) |
-| 9.7 | 210 | Set membership and dictionary updates | [positions.py](examples/positions.py) |
-| 9.8 | 211 | Type hints and keyword arguments | [measure.py](examples/measure.py) |
-| 9.9 | 213 | Comprehensions and strict zip() | [pairing.py](examples/pairing.py) |
-| 9.10 | 214 | Exceptions and finite number checks | [quality.py](examples/quality.py) |
-| 9.11 | 215 | Path objects, CSV and datetime | [clock.py](examples/clock.py) |
-| 9.12 | 216 | Instance state in a dataclass | [ledger.py](examples/ledger.py) |
-| 9.13 | 218 | Rolling iterators with deque and yield | [window.py](examples/window.py) |
-| 9.14 | 219 | Module imports and unittest | [pnl.py](examples/pnl.py) · [test_pnl.py](examples/test_pnl.py) |
-| 9.15 | 221 | NumPy arrays and vector operations | [vectors.py](examples/vectors.py) |
-| 9.16 | 222 | DataFrame.shift and rolling windows | [sessions.py](examples/sessions.py) |
-| 9.17 | 223 | Generator functions and tuple state | [replay.py](examples/replay.py) |
-| 9.18 | 225 | Regression tests with assert | [check_replay.py](examples/check_replay.py) |
-| 9.19 | 226 | Closures and asynchronous generators | [feed.py](examples/feed.py) |
-| 9.20 | 227 | Structural pattern matching and map() | [shortfall.py](examples/shortfall.py) |
-| 9.21 | 229 | Python operators and built-in types | Text in the book |
-
-## Licenses
-
-* **Original code** is available under the [MIT License](LICENSE), including code snippets in worked solutions.
-* **Teaching text** is available for [personal study](LICENSE-TEXT.md). This covers the questions, explanations and written discussion of solutions.
-
-Third-party materials remain subject to their own terms.
+[MIT license for code](../LICENSE) · [Text for personal study](../LICENSE-TEXT.md)

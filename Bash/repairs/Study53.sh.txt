@@ -1,4 +1,0 @@
-write() { echo data; echo note >&2; }
-write > demo.log 2>&42
-echo file
-cat demo.log

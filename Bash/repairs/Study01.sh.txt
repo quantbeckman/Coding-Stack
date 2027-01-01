@@ -1,1 +1,0 @@
-printf '[%K]\n' ABC XYZ

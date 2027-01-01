@@ -1,7 +1,0 @@
-q = 150
-if q >= 100:
-    print("large")
-else if q >= 150:
-    print("block")
-else:
-    print("small")

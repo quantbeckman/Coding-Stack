@@ -1,3 +1,0 @@
-seq=42
-printf -v 7id 'T%05d' "$seq"
-printf '%s %d\n' "$id" "${#id}"

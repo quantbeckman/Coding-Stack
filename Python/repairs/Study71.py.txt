@@ -1,7 +1,0 @@
-raw = "12.5"
-try:
-    value = int(raw)
-except TypeError:
-    print("reject", raw)
-else:
-    print("accept", value)

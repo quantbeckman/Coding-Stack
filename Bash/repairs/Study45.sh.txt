@@ -1,6 +1,0 @@
-for v in A B; do
-  for n in 1 2; do
-    echo "$v-$n"
-    break zero
-  done
-done

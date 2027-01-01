@@ -1,6 +1,0 @@
-p <- c(100, 120, 90)
-step <- diff(log(p))
-total <- mean(step)
-simple <- expm1(total)
-print(round(total, 5))
-print(round(simple, 5))

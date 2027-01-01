@@ -1,8 +1,0 @@
-market=US
-show() { echo "$market"; }
-report() {
-  local 7market=EU
-  show
-}
-report
-show

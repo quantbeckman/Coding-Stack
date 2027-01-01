@@ -1,4 +1,0 @@
-tag='confirmed'
-printf '[%s]\n' "${tag:!@}"
-tag=''
-printf '[%s]\n' "${tag:+present}"

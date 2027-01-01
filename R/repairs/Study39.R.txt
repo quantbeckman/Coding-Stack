@@ -1,6 +1,0 @@
-summary_px <- function(x, ...) {
-  mean(y, ...)
-}
-p <- c(100, NA, 102)
-out <- summary_px(p)
-print(out)

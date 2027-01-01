@@ -1,8 +1,0 @@
-CREATE TABLE fills(qty INTEGER);
-BEGIN;
-INSERT INTO fills VALUES (7);
-SAVEPOINT batch;
-INSERT INTO fills VALUES (3);
-RELEASE batch;
-COMMIT;
-SELECT sum(qty) FROM fills;

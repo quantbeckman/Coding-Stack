@@ -1,9 +1,0 @@
-use std::collections::HashSet;
-fn main() {
-    let mut seen = HashSet::new();
-    let mut total = 0;
-    for (id, q) in [(7, 5), (8, 3), (7, 5)] {
-        if seen.insert(id).is_some() { total += q; }
-    }
-    println!("{total}");
-}

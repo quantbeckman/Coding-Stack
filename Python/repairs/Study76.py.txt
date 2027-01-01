@@ -1,6 +1,0 @@
-import json
-from decimal import Decimal
-
-s = '{"price": 25.10}'
-p = json.load(s)["price"]
-print(type(p).__name__, p)

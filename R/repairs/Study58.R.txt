@@ -1,5 +1,0 @@
-x <- c(-2, 0, 2)
-centered <- x - mean(x)
-v <- var(sample_x)
-print(v)
-print(sqrt(v))

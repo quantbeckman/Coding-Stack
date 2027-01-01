@@ -1,6 +1,0 @@
-lots <- 4L
-size <- 25L
-shares <- lots * "25"
-print(shares)
-print(typeof(shares))
-print(typeof(shares / 2))

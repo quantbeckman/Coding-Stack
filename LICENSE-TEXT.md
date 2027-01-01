@@ -4,7 +4,7 @@ Copyright © 2027 Quant Beckman. All rights reserved.
 
 ## What this covers
 
-These terms cover the original teaching text in Coding Stack, including exercise prompts, explanations, study guides, answer discussions and commentary in the Markdown files. The original programs and code snippets, including the code inside worked solutions, are licensed separately under the [MIT License](LICENSE). Third-party materials retain their own licenses.
+These terms cover the original teaching text in Coding Stack, including exercise prompts, explanations, notebook instructions, exercise discussions and commentary in Markdown cells and files. The original programs and code snippets, including the code inside worked solutions, are licensed separately under the [MIT License](LICENSE). Third-party materials retain their own licenses.
 
 ## What you may do
 

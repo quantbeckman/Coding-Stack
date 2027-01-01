@@ -1,9 +1,0 @@
-#include <iostream>
-struct Quote {
-    int bid, ask;
-    int size{1};
-};
-int main() {
-    Quote q{.ask = 102, .bid = 99};
-    std::cout << q.ask * q.size << '\n';
-}

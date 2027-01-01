@@ -1,3 +1,0 @@
-set -- buy ABC 20
-shift many
-printf 'left=%s first=%s\n' "$#" "$1"

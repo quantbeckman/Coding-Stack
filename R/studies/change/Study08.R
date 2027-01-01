@@ -1,5 +1,0 @@
-p <- c(A = 98, B = 102)
-print(p)
-print(typeof(p))
-print(length(p))
-print(is.numeric(p))

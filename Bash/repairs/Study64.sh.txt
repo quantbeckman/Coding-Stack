@@ -1,7 +1,0 @@
-mkdir -p ticks
-touch ticks/$'day\n1'
-n=0
-while IFS= read -r -d '' p; do
-  ((n += 1))
-done < <(find ticks -type ? -print0)
-echo "$n"

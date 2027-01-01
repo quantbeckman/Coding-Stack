@@ -1,6 +1,0 @@
-p <- c(99, 101, 102, 95)
-q <- c(10, 0, 10, 0)
-take <- (p >= 100) | (q > 0)
-print(take)
-print(which(take))
-print(sum(take))

@@ -1,4 +1,0 @@
-left=1
-((left -= )))
-rc=$?
-printf 'left=%d status=%d\n' "$left" "$rc"

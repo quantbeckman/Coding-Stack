@@ -1,5 +1,0 @@
-x <- c(-2, 0, 2)
-centered <- x - mean(x)
-v <- mean(centered^2)
-print(v)
-print(sqrt(v))

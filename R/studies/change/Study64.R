@@ -1,6 +1,0 @@
-set.seed(3)
-r <- c(-2, 1, 3, 5, 7, 9)
-i <- sample.int(length(r), replace = TRUE)
-print(i)
-print(length(unique(i)))
-print(mean(r[i]))

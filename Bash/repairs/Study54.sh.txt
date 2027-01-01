@@ -1,2 +1,0 @@
-IFS= read -Z line <<< 'ABC\X'
-printf '<%s>\n' "$line"

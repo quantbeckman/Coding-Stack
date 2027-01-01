@@ -1,5 +1,0 @@
-rule <- quote(q * px - fee)
-desk <- list(q = 20, px = 25, fee = 2)
-out <- eval(rule, envir = desk)
-print(rule)
-print(out)

@@ -1,5 +1,0 @@
-s <- c("sell", "buy", "sell")
-f <- factor(s, levels = c("sell", "buy"))
-print(as.integer(f))
-print(as.character(f))
-print(levels(f))

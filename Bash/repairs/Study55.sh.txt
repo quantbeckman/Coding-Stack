@@ -1,2 +1,0 @@
-IFS=, read -r 4a b <<< 'ABC,9,50'
-printf '[%s][%s]\n' "$a" "$b"

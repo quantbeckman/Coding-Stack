@@ -1,3 +1,0 @@
-day = ["M", "Tu", "W", "Th"]
-print(day[::0])
-print(day[2:])

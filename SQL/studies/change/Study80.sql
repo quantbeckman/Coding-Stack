@@ -1,4 +1,0 @@
-CREATE TABLE price(k INTEGER, px INTEGER);
-CREATE INDEX lookup ON price(k, px);
-EXPLAIN QUERY PLAN
-SELECT px FROM price WHERE k + 0 = 17;

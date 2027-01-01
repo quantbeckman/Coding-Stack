@@ -1,8 +1,0 @@
-#include <iostream>
-int fee(int q, int rate) {
-    return q * rate;
-}
-int main() {
-    int shares{12};
-    std::cout << fee(shares) << '\n';
-}

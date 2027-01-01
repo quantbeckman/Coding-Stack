@@ -1,7 +1,0 @@
-q <- 0
-if (c(TRUE, FALSE)) {
-  status <- "long"
-} else {
-  status <- "flat or short"
-}
-print(status)

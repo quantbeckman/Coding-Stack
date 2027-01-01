@@ -1,5 +1,0 @@
-loss <- c(1, 2, 4, 10)
-p <- c(0.5, 0.75)
-q <- quantile(loss, probs = p, type = 1)
-print(q)
-print(q[2] - q[1])

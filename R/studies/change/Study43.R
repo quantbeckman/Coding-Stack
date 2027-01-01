@@ -1,6 +1,0 @@
-w <- data.frame(id = c("A", "B"), q = c(2, 3))
-p <- data.frame(id = c("A", "C"), px = c(10, 5))
-d <- merge(w, p, by = "id", all.x = TRUE)
-print(d$id)
-print(d$q * d$px)
-print(nrow(d))

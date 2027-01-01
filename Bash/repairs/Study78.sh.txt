@@ -1,4 +1,0 @@
-check() { return 0; }
-save() { return invalid; }
-check && save || echo failed
-echo complete
