@@ -51,3 +51,30 @@ Work through the files in the order shown. Run `bash streams.sh` before `bash pr
 | 9.18 | 225 | `daily.sh` |
 
 The MIT license covers the code. The text is for personal study.
+
+## Chapter 10 — The daily delivery
+
+Use Bash 5 on Linux or WSL with GNU tools, awk, cmp and flock from util-linux. The transfer exercise inspects arguments offline. Open `Practice` in a terminal. Run the first file with the command below. Substitute the corresponding Answer file for the worked solution.
+
+```sh
+LC_ALL=C bash Lab01.sh
+```
+
+| Section | Case | Program | Exercise | Solution | Files in Practice |
+|---|---:|---:|---:|---:|---|
+| 10.1 | 237 | 238 | 239 | 240 | `Lab01.sh`, `Answer01.sh` |
+| 10.2 | 241 | 242 | 243 | 244 | `Lab02.sh`, `Answer02.sh` |
+| 10.3 | 245 | 246 | 247 | 248 | `Lab03.sh`, `Answer03.sh` |
+| 10.4 | 249 | 250 | 251 | 252 | `Lab04.sh`, `Answer04.sh` |
+| 10.5 | 253 | 254 | 255 | 256 | `Lab05.sh`, `Answer05.sh` |
+| 10.6 | 257 | 258 | 259 | 260 | `Lab06.sh`, `Answer06.sh` |
+
+### Project
+
+Run the three scripts from Practice. The third uses daily.sh and totals.awk from the parent folder.
+
+| Page | File | Topic |
+|---:|---|---|
+| 261 | `Project01.sh` | What the scheduled job inherits |
+| 262 | `Project02.sh` | One schedule and one reporting date |
+| 263 | `Project03.sh` | Can the previous report survive? |

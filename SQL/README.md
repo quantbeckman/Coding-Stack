@@ -54,3 +54,32 @@ Start `sqlite3 :memory:` in this folder. Enter `.read 01_start.sql` and then `.r
 | 9.21 | 228 | See the book |
 
 The MIT license covers the code. The text is for personal study.
+
+## Chapter 10 — Market data as of a decision
+
+Use the SQLite 3.38 or later command line. Each file builds its own tables in a fresh database. Use list mode with headers off. Open `Practice` in a terminal. Run the first file with the command below. Substitute the corresponding Answer file for the worked solution.
+
+```sh
+sqlite3 -batch -noheader -list :memory: < Lab01.sql
+```
+
+The optional checks in `Engines/README.md` cover sections 10.13 and 10.14 with DuckDB and PostgreSQL.
+
+| Section | Case | Program | Exercise | Solution | Files in Practice |
+|---|---:|---:|---:|---:|---|
+| 10.1 | 240 | 241 | 242 | 243 | `Lab01.sql`, `Answer01.sql` |
+| 10.2 | 244 | 245 | 246 | 247 | `Lab02.sql`, `Answer02.sql` |
+| 10.3 | 248 | 249 | 250 | 251 | `Lab03.sql`, `Answer03.sql` |
+| 10.4 | 252 | 253 | 254 | 255 | `Lab04.sql`, `Answer04.sql` |
+| 10.5 | 256 | 257 | 258 | 259 | `Lab05.sql`, `Answer05.sql` |
+| 10.6 | 260 | 261 | 262 | 263 | `Lab06.sql`, `Answer06.sql` |
+| 10.7 | 264 | 265 | 266 | 267 | `Lab07.sql`, `Answer07.sql` |
+| 10.8 | 268 | 269 | 270 | 271 | `Lab08.sql`, `Answer08.sql` |
+| 10.9 | 272 | 273 | 274 | 275 | `Lab09.sql`, `Answer09.sql` |
+| 10.10 | 276 | 277 | 278 | 279 | `Lab10.sql`, `Answer10.sql` |
+| 10.11 | 280 | 281 | 282 | 283 | `Lab11.sql`, `Answer11.sql` |
+| 10.12 | 284 | 285 | 286 | 287 | `Lab12.sql`, `Answer12.sql` |
+| 10.13 | 288 | 289 | 290 | 291 | `Lab13.sql`, `Answer13.sql` |
+| 10.14 | 292 | 293 | 294 | 295 | `Lab14.sql`, `Answer14.sql` |
+| 10.15 | 296 | 297 | 298 | 299 | `Lab15.sql`, `Answer15.sql` |
+| 10.16 | 300 | 301 | 302 | 303 | `Lab16.sql`, `Answer16.sql` |

@@ -1,0 +1,17 @@
+{
+  "Lab01.sh": "Wrong session 2027-01-04\nReport withheld",
+  "Answer01.sh": "2027-01-05 20",
+  "Lab02.sh": "Already received",
+  "Answer02.sh": "Inspect changes",
+  "Lab03.sh": "Second job status 75\nSecond job admitted",
+  "Answer03.sh": "Second job status 75\nSecond job status 75",
+  "Lab04.sh": "Stages 0 2 0\nBad row 2\nWithheld",
+  "Answer04.sh": "Stages 0 0 0\n99\n105",
+  "Lab05.sh": "Check 0\nCheck 1\nCheck 3\nNo further check",
+  "Answer05.sh": "Check 0\nCheck 1\nCheck 3\nCheck 7\nAvailable",
+  "Lab06.sh": "Arguments 4\n0 <scp>\n1 <-B>\n2 <./close report.tsv>\n3 <archive:/incoming/>",
+  "Answer06.sh": "Arguments 1\n0 <scp -B ./close report.tsv archive:/incoming/>",
+  "Project01.sh": "No local close\nABC 12",
+  "Project02.sh": "2027-01-05 yes",
+  "Project03.sh": "Previous report intact"
+}

@@ -1,6 +1,6 @@
 # Java
 
-Open `00_Java.ipynb` in Jupyter. You need a JDK, version 17 or later. The opening example on page 16 uses `Cost.java`.
+Open `00_Java.ipynb` in Jupyter. You need a JDK, version 21 or later for all chapters. The opening example on page 16 uses `Cost.java`.
 
 To run `Study01.java` from Section 1.1 on page 19, open a terminal in this folder and enter the command below.
 
@@ -53,3 +53,33 @@ Keep `data.txt` beside the reader. Run `javac Reconcile.java Tests.java && java 
 | 9.20 | 229 | `desk/Cost.java` |
 
 The MIT license covers the code. The text is for personal study.
+
+## Chapter 10 — Trade processing on the JVM
+
+Use JDK 21 or later for this chapter, including the virtual thread example. The previous chapters still work with JDK 17. Open `Practice` in a terminal. Run the first file with the command below. Substitute the corresponding Answer file for the worked solution.
+
+```sh
+java Lab01.java
+```
+
+| Section | Case | Program | Exercise | Solution | Files in Practice |
+|---|---:|---:|---:|---:|---|
+| 10.1 | 239 | 240 | 241 | 242 | `Lab01.java`, `Answer01.java` |
+| 10.2 | 243 | 244 | 245 | 246 | `Lab02.java`, `Answer02.java` |
+| 10.3 | 247 | 248 | 249 | 250 | `Lab03.java`, `Answer03.java` |
+| 10.4 | 251 | 252 | 253 | 254 | `Lab04.java`, `Answer04.java` |
+| 10.5 | 255 | 256 | 257 | 258 | `Lab05.java`, `Answer05.java` |
+| 10.6 | 259 | 260 | 261 | 262 | `Lab06.java`, `Answer06.java` |
+| 10.7 | 263 | 264 | 265 | 266 | `Lab07.java`, `Answer07.java` |
+| 10.8 | 267 | 268 | 269 | 270 | `Lab08.java`, `Answer08.java` |
+| 10.9 | 271 | 272 | 273 | 274 | `Lab09.java`, `Answer09.java` |
+| 10.10 | 275 | 276 | 277 | 278 | `Lab10.java`, `Answer10.java` |
+| 10.11 | 279 | 280 | 281 | 282 | `Lab11.java`, `Answer11.java` |
+| 10.12 | 283 | 284 | 285 | 286 | `Lab12.java`, `Answer12.java` |
+| 10.13 | 287 | 288 | 289 | 290 | `Lab13.java`, `Answer13.java` |
+| 10.14 | 291 | 292 | 293 | 294 | `Lab14.java`, `Answer14.java` |
+| 10.15 | 295 | 296 | 297 | 298 | `Lab15.java`, `Answer15.java` |
+| 10.16 | 299 | 300 | 301 | 302 | `Lab16.java`, `Answer16.java` |
+| 10.17 | 303 | 304 | 305 | 306 | `Lab17.java`, `Answer17.java` |
+| 10.18 | 307 | 308 | 309 | 310 | `Lab18.java`, `Answer18.java` |
+| 10.19 | 311 | 312 | 313 | 314 | `Lab19.java`, `Answer19.java` |

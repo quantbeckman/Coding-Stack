@@ -1,0 +1,12 @@
+use std::thread;
+fn count<T: Send + 'static>(
+    rows: Vec<T>,
+) -> thread::JoinHandle<usize> {
+    thread::spawn(move || rows.len())
+}
+fn main() {
+    let failed = vec![41,43,43];
+    let job = count(failed);
+    let n = job.join().unwrap();
+    println!("reports {n}");
+}

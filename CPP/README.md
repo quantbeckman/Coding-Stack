@@ -51,3 +51,50 @@ Keep `data.txt` beside the file reader. Section 9.18 splits a calculation across
 | 9.18 | 226 | `mean.hpp`, `mean.cpp`, `tests.cpp` |
 
 The MIT license covers the code. The text is for personal study.
+
+## Chapter 10 — Orders, memory and execution
+
+Use a C++20 compiler on Linux with POSIX threads. The memory layout examples use GCC on x86-64. Object sizes can differ on other platforms. Open `Practice` in a terminal. Run the first file with the command below. Substitute the corresponding Answer file for the worked solution.
+
+```sh
+g++ -std=c++20 -O2 -pthread Lab01.cpp -o lab
+./lab
+```
+
+| Section | Case | Program | Exercise | Solution | Files in Practice |
+|---|---:|---:|---:|---:|---|
+| 10.1 | 236 | 237 | 238 | 239 | `Lab01.cpp`, `Answer01.cpp` |
+| 10.2 | 240 | 241 | 242 | 243 | `Lab02.cpp`, `Answer02.cpp` |
+| 10.3 | 244 | 245 | 246 | 247 | `Lab03.cpp`, `Answer03.cpp` |
+| 10.4 | 248 | 249 | 250 | 251 | `Lab04.cpp`, `Answer04.cpp` |
+| 10.5 | 252 | 253 | 254 | 255 | `Lab05.cpp`, `Answer05.cpp` |
+| 10.6 | 256 | 257 | 258 | 259 | `Lab06.cpp`, `Answer06.cpp` |
+| 10.7 | 260 | 261 | 262 | 263 | `Lab07.cpp`, `Answer07.cpp` |
+| 10.8 | 264 | 265 | 266 | 267 | `Lab08.cpp`, `Answer08.cpp` |
+| 10.9 | 268 | 269 | 270 | 271 | `Lab09.cpp`, `Answer09.cpp` |
+| 10.10 | 272 | 273 | 274 | 275 | `Lab10.cpp`, `Answer10.cpp` |
+| 10.11 | 276 | 277 | 278 | 279 | `Lab11.cpp`, `Answer11.cpp` |
+| 10.12 | 280 | 281 | 282 | 283 | `Lab12.cpp`, `Answer12.cpp` |
+| 10.13 | 284 | 285 | 286 | 287 | `Lab13.cpp`, `Answer13.cpp` |
+| 10.14 | 288 | 289 | 290 | 291 | `Lab14.cpp`, `Answer14.cpp` |
+| 10.15 | 292 | 293 | 294 | 295 | `Lab15.cpp`, `Answer15.cpp` |
+| 10.16 | 296 | 297 | 298 | 299 | `Lab16.cpp`, `Answer16.cpp` |
+| 10.17 | 300 | 301 | 302 | 303 | `Lab17.cpp`, `Answer17.cpp` |
+| 10.18 | 304 | 305 | 306 | 307 | `Lab18.cpp`, `Answer18.cpp` |
+| 10.19 | 308 | 309 | 310 | 311 | `Lab19.cpp`, `Answer19.cpp` |
+| 10.20 | 312 | 313 | 314 | 315 | `Lab20.cpp`, `Answer20.cpp` |
+| 10.21 | 316 | 317 | 318 | 319 | `Lab21.cpp`, `Answer21.cpp` |
+| 10.22 | 320 | 321 | 322 | 323 | `Lab22.cpp`, `Answer22.cpp` |
+| 10.23 | 324 | 325 | 326 | 327 | `Lab23.cpp`, `Answer23.cpp` |
+
+### Project
+
+Compile each project file as for Lab01.cpp. The exit status of the last test is zero on success.
+
+| Page | File | Topic |
+|---:|---|---|
+| 328 | `Project01.cpp` | Who gets credit for a fill? |
+| 329 | `Project02.cpp` | The same evidence in both orders |
+| 330 | `Project03.cpp` | Cash and quantity across the boundary |
+| 331 | `Project04.cpp` | What each worker returns |
+| 332 | `Project05.cpp` | Move the split through every row |

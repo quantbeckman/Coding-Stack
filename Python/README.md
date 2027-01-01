@@ -54,3 +54,48 @@ Keep the modules beside the scripts that import them. Sections 9.15 and 9.16 use
 | 9.21 | 229 | See the book |
 
 The MIT license covers the code. The text is for personal study.
+
+## Chapter 10 — Research on a trading calendar
+
+Use Python 3.11 or later with NumPy and pandas. Run each file as a separate program so it owns its event loop and worker processes. Open `Practice` in a terminal. Run the first file with the command below. Substitute the corresponding Answer file for the worked solution.
+
+```sh
+python3 Lab01.py
+```
+
+| Section | Case | Program | Exercise | Solution | Files in Practice |
+|---|---:|---:|---:|---:|---|
+| 10.1 | 243 | 244 | 245 | 246 | `Lab01.py`, `Answer01.py` |
+| 10.2 | 247 | 248 | 249 | 250 | `Lab02.py`, `Answer02.py` |
+| 10.3 | 251 | 252 | 253 | 254 | `Lab03.py`, `Answer03.py` |
+| 10.4 | 255 | 256 | 257 | 258 | `Lab04.py`, `Answer04.py` |
+| 10.5 | 259 | 260 | 261 | 262 | `Lab05.py`, `Answer05.py` |
+| 10.6 | 263 | 264 | 265 | 266 | `Lab06.py`, `Answer06.py` |
+| 10.7 | 267 | 268 | 269 | 270 | `Lab07.py`, `Answer07.py` |
+| 10.8 | 271 | 272 | 273 | 274 | `Lab08.py`, `Answer08.py` |
+| 10.9 | 275 | 276 | 277 | 278 | `Lab09.py`, `Answer09.py` |
+| 10.10 | 279 | 280 | 281 | 282 | `Lab10.py`, `Answer10.py` |
+| 10.11 | 283 | 284 | 285 | 286 | `Lab11.py`, `Answer11.py` |
+| 10.12 | 287 | 288 | 289 | 290 | `Lab12.py`, `Answer12.py` |
+| 10.13 | 291 | 292 | 293 | 294 | `Lab13.py`, `Answer13.py` |
+| 10.14 | 295 | 296 | 297 | 298 | `Lab14.py`, `Answer14.py` |
+| 10.15 | 299 | 300 | 301 | 302 | `Lab15.py`, `Answer15.py` |
+| 10.16 | 303 | 304 | 305 | 306 | `Lab16.py`, `Answer16.py` |
+| 10.17 | 307 | 308 | 309 | 310 | `Lab17.py`, `Answer17.py` |
+| 10.18 | 311 | 312 | 313 | 314 | `Lab18.py`, `Answer18.py` |
+| 10.19 | 315 | 316 | 317 | 318 | `Lab19.py`, `Answer19.py` |
+| 10.20 | 319 | 320 | 321 | 322 | `Lab20.py`, `Answer20.py` |
+| 10.21 | 323 | 324 | 325 | 326 | `Lab21.py`, `Answer21.py` |
+| 10.22 | 327 | 328 | 329 | 330 | `Lab22.py`, `Answer22.py` |
+
+### Project
+
+Run Project01.py through Project05.py in order. Keep the files together for the imports.
+
+| Page | File | Topic |
+|---:|---|---|
+| 331 | `Project01.py` | The close the desk had on file |
+| 332 | `Project02.py` | Decisions at the open |
+| 333 | `Project03.py` | Two versions of Monday |
+| 334 | `Project04.py` | Every file order |
+| 335 | `Project05.py` | When a report goes missing |
