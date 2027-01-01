@@ -98,8 +98,8 @@ If compilation cannot find `quickfix/Session.h`, check the development package. 
 
 ## References
 
-* QuickFIX engine documentation, [Configuration](https://quickfixengine.org/c/documentation/getting-started/configuration.html) and [Sending messages](https://quickfixengine.org/c/documentation/working-with-messages/sending-messages.html).
-* [FIX 4.4 data dictionary](https://github.com/quickfix/quickfix/blob/v1.15.1/spec/FIX44.xml). The distribution includes `FIX44.xml` and the license notice in `QUICKFIX-NOTICE.txt`.
-* FIX 4.4 message reference, [Execution Report](https://www.onixs.biz/fix-dictionary/4.4/msgtype_8_8.html) and [Order Cancel Reject](https://www.onixs.biz/fix-dictionary/4.4/msgType_9_9.html).
+* QuickFIX engine documentation, Configuration and Sending messages.
+* FIX 4.4 data dictionary. The distribution includes `FIX44.xml` and the license notice in `QUICKFIX-NOTICE.txt`.
+* FIX 4.4 message reference, Execution Report and Order Cancel Reject.
 
-This product includes software developed by quickfixengine.org (http://www.quickfixengine.org/).
+This product includes software developed by quickfixengine.org (`http://www.quickfixengine.org/`).
