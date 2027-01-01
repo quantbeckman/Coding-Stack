@@ -2983,7 +2983,7 @@ Use the program named in each exercise as your starting point. The excerpts show
 
 ### Exercise 1  9.1 SOH delimiters and ASCII encoding
 
-Exercise on page 204  ·  Solution on page 248
+Exercise on page 204  ·  Solution on page 249
 
 Reduce the price in `wire.py` from 25.05 to 25.04. Predict tags 9 and 10 before running the encoder again. Restore the original input afterwards.
 
@@ -2998,7 +2998,7 @@ assert frame.endswith(b"10=038" + S)
 
 ### Exercise 2  9.3 Session identifiers and MsgSeqNum
 
-Exercise on page 207  ·  Solution on page 248
+Exercise on page 207  ·  Solution on page 249
 
 DESK sends a heartbeat with sequence 3 and then a new order. SIM has sent two messages. If neither side sends anything else, which sequence numbers appear on the order and its acknowledgment?
 
@@ -3011,7 +3011,7 @@ The order advances the outgoing DESK counter to 4. SIM has issued numbers 1 and 
 
 ### Exercise 3  9.5 NewOrderSingle fields and codes
 
-Exercise on page 209  ·  Solution on page 249
+Exercise on page 209  ·  Solution on page 250
 
 The same session receives two new orders labeled `C1` at limits of 25.05 and 25.10. Should the desk replace the stored limit with the second price? Show the fields that expose the problem.
 
@@ -3024,7 +3024,7 @@ Both messages identify a new order. The second reuses the identifier with differ
 
 ### Exercise 4  9.7 OrderCancelRequest and OrigClOrdID
 
-Exercise on page 211  ·  Solution on page 249
+Exercise on page 211  ·  Solution on page 250
 
 After a fill of 40 shares on `C1`, propose a new total of 70. Identify the replacement request and calculate the open balance if the broker accepts it before any further trade.
 
@@ -3037,7 +3037,7 @@ Give the request a fresh identifier, here `R1`, and link it to `C1`. Tag 38 cont
 
 ### Exercise 5  9.12 Typed FIX44::NewOrderSingle fields
 
-Exercise on page 218  ·  Solution on page 250
+Exercise on page 218  ·  Solution on page 251
 
 Remove the price setter in `messages.hpp`. Would a successful build prove that the resulting limit order was valid? Add a check before the function returns.
 
@@ -3052,7 +3052,7 @@ return m;
 
 ### Exercise 6  9.18 Snapshot groups and incremental updates
 
-Exercise on page 225  ·  Solution on page 250
+Exercise on page 226  ·  Solution on page 251
 
 The snapshot shows 25.00 bid and 25.05 offered. An incremental update is missing. May the last spread be published as current? Show how to mark the result unavailable in Python.
 
@@ -3068,7 +3068,7 @@ assert spread is None
 
 ### Exercise 7  9.19 LastQty and LastPx aggregation
 
-Exercise on page 227  ·  Solution on page 251
+Exercise on page 228  ·  Solution on page 252
 
 The desk has the first trade for 40 shares but lost the next report. Tag 14 later reads 100. Given two trades and no corrections, can you recover the missing price? Show two possible cash amounts before fees.
 

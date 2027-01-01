@@ -3220,7 +3220,7 @@ Use the program named in each exercise as your starting point. The excerpts show
 
 ### Exercise 1  Source files, javac and the JVM
 
-Exercise on page 17  ·  Solution on page 229
+Exercise on page 17  ·  Solution on page 231
 
 Reduce the order in `Cost.java` from 100 shares to 40. Keep the same price and calculate the new bill in cents.
 
@@ -3232,7 +3232,7 @@ int shares = 40;
 
 ### Exercise 2  9.2 Primitive types, casts and var
 
-Exercise on page 204  ·  Solution on page 229
+Exercise on page 205  ·  Solution on page 231
 
 Set `filled` to 100 in `Fraction.java`. Compare both fractions and the partial flag. How many shares would remain outside complete lots of ten on an order of 105?
 
@@ -3245,7 +3245,7 @@ System.out.println(105 % 10);
 
 ### Exercise 3  9.4 Array traversal with indexed for loops
 
-Exercise on page 207  ·  Solution on page 229
+Exercise on page 208  ·  Solution on page 231
 
 Exchange the two quantities in `Average.java` without moving the prices. Recalculate the average and check that every quantity has a price.
 
@@ -3258,7 +3258,7 @@ if (q.length != p.length)
 
 ### Exercise 4  9.6 Constructors and private fields
 
-Exercise on page 210  ·  Solution on page 230
+Exercise on page 211  ·  Solution on page 232
 
 Give `copy` its own balance in `Balance.java` with the same initial value as `desk`. What will each account hold after both updates?
 
@@ -3270,7 +3270,7 @@ Balance copy = new Balance(desk.read());
 
 ### Exercise 5  9.10 Interfaces, overrides and lambdas
 
-Exercise on page 215  ·  Solution on page 230
+Exercise on page 216  ·  Solution on page 232
 
 Divide the 100 shares in `Rates.java` into two equal fills. Compare the three charges and explain why the last two agree.
 
@@ -3283,7 +3283,7 @@ System.out.println(minimum.charge(50)
 
 ### Exercise 6  9.11 Abstract classes and inheritance
 
-Exercise on page 216  ·  Solution on page 230
+Exercise on page 217  ·  Solution on page 232
 
 Call `charge` with zero in `Checked.java`. Does the subclass calculate a fee? Explain which declaration keeps the check in place.
 
@@ -3295,7 +3295,7 @@ System.out.println(fee.charge(0));
 
 ### Exercise 7  9.13 BigDecimal arithmetic and rounding
 
-Exercise on page 219  ·  Solution on page 231
+Exercise on page 220  ·  Solution on page 233
 
 Compare `BigDecimal` amounts built from `"25.0"` and `"25.00"` in `Decimals.java`. Would a hash map treat them as one key?
 
@@ -3310,7 +3310,7 @@ System.out.println(x.equals(y));
 
 ### Exercise 8  9.14 File I/O and exception chaining
 
-Exercise on page 220  ·  Solution on page 231
+Exercise on page 222  ·  Solution on page 233
 
 Leave the last quantity empty in `data.txt` and run `Reader.java`. Will the program publish the first forty shares as a total?
 
@@ -3323,7 +3323,7 @@ E2,
 
 ### Exercise 9  9.16 ExecutorService and Future results
 
-Exercise on page 223  ·  Solution on page 232
+Exercise on page 225  ·  Solution on page 234
 
 Work out the original sum in `Tasks.java`. Make the second task multiply the largest `long` by two with overflow checking. Where does the caller learn of the failure?
 
@@ -3336,7 +3336,7 @@ Future<Long> b = pool.submit(() ->
 
 ### Exercise 10  9.18 Exception tests and assertions
 
-Exercise on page 226  ·  Solution on page 232
+Exercise on page 227  ·  Solution on page 234
 
 Remove the conflict check from `Reconcile.java`, recompile it with `Tests.java` and run the tests. Which case fails? Restore the check.
 
@@ -3350,7 +3350,7 @@ else if (!prior.equals(f)) {
 
 ### Exercise 11  9.19 Record varargs and enum switches
 
-Exercise on page 227  ·  Solution on page 233
+Exercise on page 229  ·  Solution on page 235
 
 Compute both costs in `Shortfall.java`. Explain the sign on the sale and check both results with one test.
 

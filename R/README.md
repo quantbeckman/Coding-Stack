@@ -48,21 +48,21 @@ Run `Rscript 19_test.R` to check that truncating the history leaves earlier resu
 | 9.3 | 205 | Logical selection and is.finite() | [04_gaps.R](examples/04_gaps.R) |
 | 9.4 | 206 | CSV import and date ordering | [05_import.R](examples/05_import.R) |
 | 9.5 | 207 | Factors, lists and aggregate() | [06_shapes.R](examples/06_shapes.R) |
-| 9.6 | 208 | Key validation and merge() | [07_merge.R](examples/07_merge.R) |
-| 9.7 | 209 | Function arguments and input validation | [08_function.R](examples/08_function.R) |
-| 9.8 | 210 | Indexed loops and cummax() | [09_loop.R](examples/09_loop.R) |
+| 9.6 | 209 | Key validation and merge() | [07_merge.R](examples/07_merge.R) |
+| 9.7 | 210 | Function arguments and input validation | [08_function.R](examples/08_function.R) |
+| 9.8 | 211 | Indexed loops and cummax() | [09_loop.R](examples/09_loop.R) |
 | 9.9 | 212 | List iteration with vapply() and lapply() | [10_apply.R](examples/10_apply.R) |
-| 9.10 | 213 | Function factories and closures | [11_scope.R](examples/11_scope.R) |
-| 9.11 | 214 | Matrix products and covariance | [12_matrix.R](examples/12_matrix.R) |
-| 9.12 | 215 | Normal distributions and simulation | [13_draws.R](examples/13_draws.R) |
-| 9.13 | 216 | Linear models and prediction | [14_model.R](examples/14_model.R) |
-| 9.14 | 218 | Bootstrap estimates with sample.int() | [15_bootstrap.R](examples/15_bootstrap.R) |
-| 9.15 | 219 | S3 classes and print methods | [16_class.R](examples/16_class.R) |
-| 9.16 | 220 | PDF graphics with plot() and par() | [17_plot.R](examples/17_plot.R) |
-| 9.17 | 221 | Lagged vectors and conditional selection | [18_strategy.R](examples/18_strategy.R) |
-| 9.18 | 223 | Tests with stopifnot() and all.equal() | [19_test.R](examples/19_test.R) |
-| 9.19 | 224 | Vectorized functions over data frames | [20_shortfall.R](examples/20_shortfall.R) |
-| 9.20 | 225 | Base R syntax and function reference | Text in the book |
+| 9.10 | 214 | Function factories and closures | [11_scope.R](examples/11_scope.R) |
+| 9.11 | 215 | Matrix products and covariance | [12_matrix.R](examples/12_matrix.R) |
+| 9.12 | 216 | Normal distributions and simulation | [13_draws.R](examples/13_draws.R) |
+| 9.13 | 217 | Linear models and prediction | [14_model.R](examples/14_model.R) |
+| 9.14 | 219 | Bootstrap estimates with sample.int() | [15_bootstrap.R](examples/15_bootstrap.R) |
+| 9.15 | 220 | S3 classes and print methods | [16_class.R](examples/16_class.R) |
+| 9.16 | 221 | PDF graphics with plot() and par() | [17_plot.R](examples/17_plot.R) |
+| 9.17 | 223 | Lagged vectors and conditional selection | [18_strategy.R](examples/18_strategy.R) |
+| 9.18 | 224 | Tests with stopifnot() and all.equal() | [19_test.R](examples/19_test.R) |
+| 9.19 | 225 | Vectorized functions over data frames | [20_shortfall.R](examples/20_shortfall.R) |
+| 9.20 | 226 | Base R syntax and function reference | Text in the book |
 
 ## Licenses
 

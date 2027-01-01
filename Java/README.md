@@ -49,22 +49,22 @@ The packaged copy in `desk/Cost.java` belongs to Section 9.20. From `examples`, 
 | 9.2 | 203 | Primitive types, casts and var | [Fraction.java](examples/Fraction.java) |
 | 9.3 | 205 | Boolean guards and switch expressions | [Status.java](examples/Status.java) |
 | 9.4 | 206 | Array traversal with indexed for loops | [Average.java](examples/Average.java) |
-| 9.5 | 207 | Static methods and return types | [Price.java](examples/Price.java) |
+| 9.5 | 208 | Static methods and return types | [Price.java](examples/Price.java) |
 | 9.6 | 209 | Constructors and private fields | [Balance.java](examples/Balance.java) |
-| 9.7 | 210 | Records, validation and enums | [Trade.java](examples/Trade.java) |
-| 9.8 | 211 | List, Set and Map operations | [Repeats.java](examples/Repeats.java) |
+| 9.7 | 211 | Records, validation and enums | [Trade.java](examples/Trade.java) |
+| 9.8 | 212 | List, Set and Map operations | [Repeats.java](examples/Repeats.java) |
 | 9.9 | 213 | Generic methods, wildcards and Optional | [First.java](examples/First.java) |
-| 9.10 | 214 | Interfaces, overrides and lambdas | [Rates.java](examples/Rates.java) |
-| 9.11 | 215 | Abstract classes and inheritance | [Checked.java](examples/Checked.java) |
-| 9.12 | 216 | Stream filters and grouped reductions | [Group.java](examples/Group.java) |
-| 9.13 | 218 | BigDecimal arithmetic and rounding | [Decimals.java](examples/Decimals.java) |
-| 9.14 | 219 | File I/O and exception chaining | [data.txt](examples/data.txt) · [Reader.java](examples/Reader.java) |
-| 9.15 | 220 | Instant, Duration and time zones | [Time.java](examples/Time.java) |
-| 9.16 | 222 | ExecutorService and Future results | [Tasks.java](examples/Tasks.java) |
-| 9.17 | 223 | Duplicate detection with putIfAbsent | [Reconcile.java](examples/Reconcile.java) |
-| 9.18 | 224 | Exception tests and assertions | [Tests.java](examples/Tests.java) |
-| 9.19 | 226 | Record varargs and enum switches | [Shortfall.java](examples/Shortfall.java) |
-| 9.20 | 227 | Java syntax and compiler diagnostics | [desk/Cost.java](examples/desk/Cost.java) |
+| 9.10 | 215 | Interfaces, overrides and lambdas | [Rates.java](examples/Rates.java) |
+| 9.11 | 216 | Abstract classes and inheritance | [Checked.java](examples/Checked.java) |
+| 9.12 | 217 | Stream filters and grouped reductions | [Group.java](examples/Group.java) |
+| 9.13 | 219 | BigDecimal arithmetic and rounding | [Decimals.java](examples/Decimals.java) |
+| 9.14 | 220 | File I/O and exception chaining | [data.txt](examples/data.txt) · [Reader.java](examples/Reader.java) |
+| 9.15 | 222 | Instant, Duration and time zones | [Time.java](examples/Time.java) |
+| 9.16 | 223 | ExecutorService and Future results | [Tasks.java](examples/Tasks.java) |
+| 9.17 | 225 | Duplicate detection with putIfAbsent | [Reconcile.java](examples/Reconcile.java) |
+| 9.18 | 226 | Exception tests and assertions | [Tests.java](examples/Tests.java) |
+| 9.19 | 228 | Record varargs and enum switches | [Shortfall.java](examples/Shortfall.java) |
+| 9.20 | 229 | Java syntax and compiler diagnostics | [desk/Cost.java](examples/desk/Cost.java) |
 
 ## Licenses
 

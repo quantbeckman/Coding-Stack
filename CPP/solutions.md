@@ -3242,7 +3242,7 @@ Use the program named in each exercise as your starting point. The excerpts show
 
 ### Exercise 1  9.2 Typed input and stream failure
 
-Exercise on page 204  ·  Solution on page 226
+Exercise on page 205  ·  Solution on page 228
 
 Run `input.cpp` with `XYZ -4 100`. Will the program reject the record? Explain how the desk should interpret the result.
 
@@ -3254,7 +3254,7 @@ The input operator accepts a signed integer. With four shares at 100 cents and a
 
 ### Exercise 2  9.3 Boolean and conditional expressions
 
-Exercise on page 206  ·  Solution on page 226
+Exercise on page 206  ·  Solution on page 228
 
 Try a sale of 500 shares and another of 501 in `side.cpp`. Predict the output and exit status of each run, then express the permitted quantity range as one condition.
 
@@ -3266,7 +3266,7 @@ quantity >= 1 && quantity <= 500
 
 ### Exercise 3  9.4 Loop bounds and counter updates
 
-Exercise on page 207  ·  Solution on page 227
+Exercise on page 207  ·  Solution on page 228
 
 Raise the limit in `batches.cpp` to 20 shares. List the message sizes for all 41 shares and explain what a zero limit would do.
 
@@ -3278,7 +3278,7 @@ int sent = std::min(left, 20);
 
 ### Exercise 4  9.5 Functions and reference parameters
 
-Exercise on page 208  ·  Solution on page 227
+Exercise on page 209  ·  Solution on page 229
 
 Replace the second call in `function.cpp` with a request for zero shares. Predict all three numbers printed by the program.
 
@@ -3290,7 +3290,7 @@ int second = take(balance, 0);
 
 ### Exercise 5  9.6 Vectors, arrays and indexed access
 
-Exercise on page 210  ·  Solution on page 227
+Exercise on page 210  ·  Solution on page 229
 
 Use a range loop to add one share to each element of `sizes` in `series.cpp` before the sum. Which printed fields change?
 
@@ -3302,7 +3302,7 @@ for (int& q : sizes) ++q;
 
 ### Exercise 6  9.10 Optional results and exceptions
 
-Exercise on page 215  ·  Solution on page 228
+Exercise on page 216  ·  Solution on page 229
 
 Revise `average` in `absence.cpp` to distinguish zero cost on zero shares from nonzero cost on zero shares. Try `average(100, 0)` inside the existing handler.
 
@@ -3316,7 +3316,7 @@ if (q == 0 && cost != 0)
 
 ### Exercise 7  9.12 Constrained templates and lambdas
 
-Exercise on page 217  ·  Solution on page 228
+Exercise on page 218  ·  Solution on page 230
 
 Find the smallest and largest quantities in `filter.cpp` while retaining arrival order in `q`. Check that the original first element survives.
 
@@ -3331,7 +3331,7 @@ std::cout << copy.front() << ' '
 
 ### Exercise 8  9.13 Abstract classes and virtual functions
 
-Exercise on page 219  ·  Solution on page 228
+Exercise on page 220  ·  Solution on page 230
 
 Use `fee.cpp` to compare the cost of one purchase of 15 shares with three separate purchases of five shares. Apply each fee to each purchase.
 
@@ -3344,7 +3344,7 @@ std::cout << 3 * v.cost(5) << '\n';
 
 ### Exercise 9  9.15 Structured bindings and set insertion
 
-Exercise on page 221  ·  Solution on page 229
+Exercise on page 223  ·  Solution on page 230
 
 Reconstruct the amount and volume in `vwap.cpp` from the three fills. Predict the display and explain which trades the average represents.
 
@@ -3356,7 +3356,7 @@ static_cast<double>(1018) / 10
 
 ### Exercise 10  9.17 constexpr functions and static_assert
 
-Exercise on page 224  ·  Solution on page 229
+Exercise on page 226  ·  Solution on page 231
 
 Set the second price in `shortfall.cpp` to 2502. Explain why the old assertion fails, then repair it and check the printed result.
 

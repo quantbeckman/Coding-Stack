@@ -45,23 +45,23 @@ Follow the sample batch instructions in sections 9.15 and 9.16 before running `d
 | 6 | 133 | Output and error streams | [job.sh](examples/job.sh) |
 | 8 | 179 | Exit status of a background job | [check.sh](examples/check.sh) |
 | 9.1 | 202 | Quoted variables in pathnames | [paths.sh](examples/paths.sh) |
-| 9.2 | 203 | Standard streams and redirections | [streams.sh](examples/streams.sh) |
+| 9.2 | 204 | Standard streams and redirections | [streams.sh](examples/streams.sh) |
 | 9.3 | 205 | Exit codes, if and file tests | [status.sh](examples/status.sh) |
 | 9.4 | 206 | Argument counts and default values | [request.sh](examples/request.sh) |
-| 9.5 | 207 | Decimal arithmetic and input checks | [cash.sh](examples/cash.sh) |
-| 9.6 | 208 | Line input without a final newline | [records.sh](examples/records.sh) |
+| 9.5 | 208 | Decimal arithmetic and input checks | [cash.sh](examples/cash.sh) |
+| 9.6 | 209 | Line input without a final newline | [records.sh](examples/records.sh) |
 | 9.7 | 210 | Array elements as separate arguments | [names.sh](examples/names.sh) |
-| 9.8 | 211 | Pathname expansion and substitution | [patterns.sh](examples/patterns.sh) |
-| 9.9 | 212 | Pipeline failures and PIPESTATUS | [pipes.sh](examples/pipes.sh) |
-| 9.10 | 213 | Command and process substitution | [scope.sh](examples/scope.sh) |
-| 9.11 | 215 | Functions, local variables and getopts | [preview.sh](examples/preview.sh) |
-| 9.12 | 216 | Group totals in awk arrays | [weighted.sh](examples/weighted.sh) |
-| 9.13 | 217 | Temporary files and signal traps | [publish.sh](examples/publish.sh) |
-| 9.14 | 218 | Job identifiers and wait status | [jobs.sh](examples/jobs.sh) |
-| 9.15 | 219 | Record validation with awk | [totals.awk](examples/totals.awk) |
-| 9.16 | 221 | Pipeline checks and atomic rename | [daily.sh](examples/daily.sh) |
-| 9.17 | 222 | Parallel arrays and indexed arithmetic | [shortfall.sh](examples/shortfall.sh) |
-| 9.18 | 223 | Bash syntax and debugging options | [daily.sh](examples/daily.sh) |
+| 9.8 | 212 | Pathname expansion and substitution | [patterns.sh](examples/patterns.sh) |
+| 9.9 | 213 | Pipeline failures and PIPESTATUS | [pipes.sh](examples/pipes.sh) |
+| 9.10 | 214 | Command and process substitution | [scope.sh](examples/scope.sh) |
+| 9.11 | 216 | Functions, local variables and getopts | [preview.sh](examples/preview.sh) |
+| 9.12 | 217 | Group totals in awk arrays | [weighted.sh](examples/weighted.sh) |
+| 9.13 | 218 | Temporary files and signal traps | [publish.sh](examples/publish.sh) |
+| 9.14 | 219 | Job identifiers and wait status | [jobs.sh](examples/jobs.sh) |
+| 9.15 | 221 | Record validation with awk | [totals.awk](examples/totals.awk) |
+| 9.16 | 222 | Pipeline checks and atomic rename | [daily.sh](examples/daily.sh) |
+| 9.17 | 223 | Parallel arrays and indexed arithmetic | [shortfall.sh](examples/shortfall.sh) |
+| 9.18 | 225 | Bash syntax and debugging options | [daily.sh](examples/daily.sh) |
 
 ## Licenses
 

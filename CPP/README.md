@@ -51,19 +51,19 @@ Run `file.cpp` from the folder containing `data.txt` after compilation. The shor
 | 9.3 | 205 | Boolean and conditional expressions | [side.cpp](examples/side.cpp) |
 | 9.4 | 206 | Loop bounds and counter updates | [batches.cpp](examples/batches.cpp) |
 | 9.5 | 207 | Functions and reference parameters | [function.cpp](examples/function.cpp) |
-| 9.6 | 208 | Vectors, arrays and indexed access | [series.cpp](examples/series.cpp) |
+| 9.6 | 209 | Vectors, arrays and indexed access | [series.cpp](examples/series.cpp) |
 | 9.7 | 210 | Structs, scoped enums and maps | [inventory.cpp](examples/inventory.cpp) |
-| 9.8 | 211 | File streams and line parsing | [file.cpp](examples/file.cpp) · [data.txt](examples/data.txt) |
-| 9.9 | 212 | Class interfaces and private data | [order.cpp](examples/order.cpp) |
+| 9.8 | 212 | File streams and line parsing | [file.cpp](examples/file.cpp) · [data.txt](examples/data.txt) |
+| 9.9 | 213 | Class interfaces and private data | [order.cpp](examples/order.cpp) |
 | 9.10 | 214 | Optional results and exceptions | [absence.cpp](examples/absence.cpp) |
-| 9.11 | 215 | Smart pointers, moves and spans | [view.cpp](examples/view.cpp) |
-| 9.12 | 216 | Constrained templates and lambdas | [filter.cpp](examples/filter.cpp) |
-| 9.13 | 217 | Abstract classes and virtual functions | [fee.cpp](examples/fee.cpp) |
-| 9.14 | 219 | Asynchronous functions and futures | [blocks.cpp](examples/blocks.cpp) |
-| 9.15 | 220 | Structured bindings and set insertion | [vwap.cpp](examples/vwap.cpp) |
-| 9.16 | 221 | Assertions and exception tests | [vwap_test.cpp](examples/vwap_test.cpp) |
-| 9.17 | 223 | constexpr functions and static_assert | [shortfall.cpp](examples/shortfall.cpp) |
-| 9.18 | 224 | Headers, definitions and linker errors | [mean.hpp](examples/mean.hpp) · [mean.cpp](examples/mean.cpp) · [tests.cpp](examples/tests.cpp) |
+| 9.11 | 216 | Smart pointers, moves and spans | [view.cpp](examples/view.cpp) |
+| 9.12 | 217 | Constrained templates and lambdas | [filter.cpp](examples/filter.cpp) |
+| 9.13 | 219 | Abstract classes and virtual functions | [fee.cpp](examples/fee.cpp) |
+| 9.14 | 220 | Asynchronous functions and futures | [blocks.cpp](examples/blocks.cpp) |
+| 9.15 | 221 | Structured bindings and set insertion | [vwap.cpp](examples/vwap.cpp) |
+| 9.16 | 223 | Assertions and exception tests | [vwap_test.cpp](examples/vwap_test.cpp) |
+| 9.17 | 224 | constexpr functions and static_assert | [shortfall.cpp](examples/shortfall.cpp) |
+| 9.18 | 226 | Headers, definitions and linker errors | [mean.hpp](examples/mean.hpp) · [mean.cpp](examples/mean.cpp) · [tests.cpp](examples/tests.cpp) |
 
 ## Licenses
 

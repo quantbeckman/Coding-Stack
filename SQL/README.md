@@ -44,26 +44,26 @@ Run the scripts through `20_checks.sql` before comparing the independent cost ca
 |---|---:|---|---|
 | Setup | 16 | First program | [01_start.sql](examples/01_start.sql) |
 | 9.1 | 202 | CREATE TABLE and INSERT INTO | [02_assets.sql](examples/02_assets.sql) |
-| 9.2 | 203 | Composite keys and REFERENCES | [03_bars.sql](examples/03_bars.sql) |
+| 9.2 | 204 | Composite keys and REFERENCES | [03_bars.sql](examples/03_bars.sql) |
 | 9.3 | 205 | WHERE, ORDER BY and LIMIT | [04_filter.sql](examples/04_filter.sql) |
 | 9.4 | 206 | CASE expressions and NULL comparisons | [05_unknown.sql](examples/05_unknown.sql) |
 | 9.5 | 207 | GROUP BY and aggregate functions | [06_groups.sql](examples/06_groups.sql) |
-| 9.6 | 208 | LEFT JOIN and aggregate counts | [07_join.sql](examples/07_join.sql) |
-| 9.7 | 209 | CROSS JOIN and NOT EXISTS | [08_gaps.sql](examples/08_gaps.sql) |
+| 9.6 | 209 | LEFT JOIN and aggregate counts | [07_join.sql](examples/07_join.sql) |
+| 9.7 | 210 | CROSS JOIN and NOT EXISTS | [08_gaps.sql](examples/08_gaps.sql) |
 | 9.8 | 211 | UNION ALL and duplicate detection | [09_sets.sql](examples/09_sets.sql) |
-| 9.9 | 212 | CREATE VIEW and LAG | [10_returns.sql](examples/10_returns.sql) |
-| 9.10 | 213 | Window aggregates over prior rows | [11_frames.sql](examples/11_frames.sql) |
-| 9.11 | 214 | RANK and CTEs over matched dates | [12_rank.sql](examples/12_rank.sql) |
-| 9.12 | 215 | Recursive CTEs with ROW_NUMBER | [13_path.sql](examples/13_path.sql) |
-| 9.13 | 216 | UPDATE, DELETE and partial rollback | [14_changes.sql](examples/14_changes.sql) |
-| 9.14 | 217 | Correlated timestamp lookups | [15_asof.sql](examples/15_asof.sql) |
-| 9.15 | 218 | CREATE INDEX and query plans | [16_plan.sql](examples/16_plan.sql) |
-| 9.16 | 220 | Named parameters in SQLite | [17_bind.sql](examples/17_bind.sql) |
-| 9.17 | 221 | Parent and child table definitions | [18_orders.sql](examples/18_orders.sql) |
-| 9.18 | 222 | Views with preaggregated joins | [19_report.sql](examples/19_report.sql) |
-| 9.19 | 223 | SQL assertions within transactions | [20_checks.sql](examples/20_checks.sql) |
-| 9.20 | 224 | Chained CTEs and aggregate expressions | [21_shortfall.sql](examples/21_shortfall.sql) |
-| 9.21 | 226 | SQL clauses and SQLite extensions | Text in the book |
+| 9.9 | 213 | CREATE VIEW and LAG | [10_returns.sql](examples/10_returns.sql) |
+| 9.10 | 214 | Window aggregates over prior rows | [11_frames.sql](examples/11_frames.sql) |
+| 9.11 | 215 | RANK and CTEs over matched dates | [12_rank.sql](examples/12_rank.sql) |
+| 9.12 | 216 | Recursive CTEs with ROW_NUMBER | [13_path.sql](examples/13_path.sql) |
+| 9.13 | 217 | UPDATE, DELETE and partial rollback | [14_changes.sql](examples/14_changes.sql) |
+| 9.14 | 219 | Correlated timestamp lookups | [15_asof.sql](examples/15_asof.sql) |
+| 9.15 | 220 | CREATE INDEX and query plans | [16_plan.sql](examples/16_plan.sql) |
+| 9.16 | 221 | Named parameters in SQLite | [17_bind.sql](examples/17_bind.sql) |
+| 9.17 | 223 | Parent and child table definitions | [18_orders.sql](examples/18_orders.sql) |
+| 9.18 | 224 | Views with preaggregated joins | [19_report.sql](examples/19_report.sql) |
+| 9.19 | 225 | SQL assertions within transactions | [20_checks.sql](examples/20_checks.sql) |
+| 9.20 | 227 | Chained CTEs and aggregate expressions | [21_shortfall.sql](examples/21_shortfall.sql) |
+| 9.21 | 228 | SQL clauses and SQLite extensions | Text in the book |
 
 ## Licenses
 

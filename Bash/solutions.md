@@ -2831,7 +2831,7 @@ Use the program named in each exercise as your starting point. The excerpts show
 
 ### Exercise 1  Shell commands, paths and arguments
 
-Exercise on page 17  ·  Solution on page 225
+Exercise on page 17  ·  Solution on page 227
 
 Print `New York` and `London` with one format. What happens when you remove the quotes around the first name?
 
@@ -2844,7 +2844,7 @@ printf '%s\n' New York London
 
 ### Exercise 2  9.1 Quoted variables in pathnames
 
-Exercise on page 203  ·  Solution on page 225
+Exercise on page 203  ·  Solution on page 227
 
 Locate the file written by `paths.sh`. How can you give its full path from the directory where you ran the script?
 
@@ -2858,7 +2858,7 @@ printf '%s\n' "$PWD/quotes/ABC close.txt"
 
 ### Exercise 3  9.2 Standard streams and redirections
 
-Exercise on page 205  ·  Solution on page 226
+Exercise on page 205  ·  Solution on page 228
 
 Send the last `cat` in `streams.sh` to standard error. Compare the two orders of redirection. Where does the warning go?
 
@@ -2871,7 +2871,7 @@ bash streams.sh 2>&1 > other.log
 
 ### Exercise 4  9.3 Exit codes, if and file tests
 
-Exercise on page 206  ·  Solution on page 226
+Exercise on page 206  ·  Solution on page 228
 
 Print `ok` after `status.sh` succeeds. Which operator would print a message after failure? Explain what happens if the middle command of an AND-OR list fails.
 
@@ -2884,7 +2884,7 @@ bash status.sh || printf 'failed\n'
 
 ### Exercise 5  9.4 Argument counts and default values
 
-Exercise on page 207  ·  Solution on page 226
+Exercise on page 207  ·  Solution on page 228
 
 Pass an empty second argument to `request.sh`. Compare the default expressions with and without a colon.
 
@@ -2897,7 +2897,7 @@ printf 'status=%d\n' "$?"
 
 ### Exercise 6  9.5 Decimal arithmetic and input checks
 
-Exercise on page 208  ·  Solution on page 227
+Exercise on page 209  ·  Solution on page 229
 
 Price one share at 2,503 cents with `qty=01`. Why does Bash object if you give its integer formatter the raw argument `08`?
 
@@ -2910,7 +2910,7 @@ px=2503
 
 ### Exercise 7  9.7 Array elements as separate arguments
 
-Exercise on page 211  ·  Solution on page 227
+Exercise on page 211  ·  Solution on page 229
 
 Remove element 1 from `files` in `names.sh` before printing the count. Which indices and filenames survive?
 
@@ -2925,7 +2925,7 @@ done
 
 ### Exercise 8  9.8 Pathname expansion and substitution
 
-Exercise on page 212  ·  Solution on page 227
+Exercise on page 213  ·  Solution on page 229
 
 Strip the longest suffix that starts with a dot from `ABC.X.tsv`. What would the shortest match remove?
 
@@ -2938,7 +2938,7 @@ printf '%s\n' "${base%%.*}" "${base%.*}"
 
 ### Exercise 9  9.9 Pipeline failures and PIPESTATUS
 
-Exercise on page 213  ·  Solution on page 228
+Exercise on page 214  ·  Solution on page 230
 
 Disable `pipefail` in `pipes.sh`. How does the script interpret the zero printed by `wc` now?
 
@@ -2950,7 +2950,7 @@ set +o pipefail
 
 ### Exercise 10  9.10 Command and process substitution
 
-Exercise on page 214  ·  Solution on page 228
+Exercise on page 215  ·  Solution on page 230
 
 Feed the same numbers to the loop in `scope.sh` through a pipeline. What value reaches the outer shell?
 
@@ -2964,7 +2964,7 @@ done
 
 ### Exercise 11  9.11 Functions, local variables and getopts
 
-Exercise on page 216  ·  Solution on page 228
+Exercise on page 217  ·  Solution on page 230
 
 Ask `preview.sh` for a file that does not exist. Recover the exit status before another command changes it.
 
@@ -2977,7 +2977,7 @@ printf 'status=%d\n' "$?"
 
 ### Exercise 12  9.12 Group totals in awk arrays
 
-Exercise on page 217  ·  Solution on page 229
+Exercise on page 218  ·  Solution on page 231
 
 Find both weighted prices in `weighted.sh`. Change the final ABC quantity from three to two and then to zero. Explain each result.
 
@@ -2991,7 +2991,7 @@ printf 'status=%d\n' "$?"
 
 ### Exercise 13  9.14 Job identifiers and wait status
 
-Exercise on page 219  ·  Solution on page 229
+Exercise on page 221  ·  Solution on page 231
 
 Change the second market in `jobs.sh` to ABC. How many checks complete, and what status does the parent return?
 
@@ -3003,7 +3003,7 @@ markets=(ABC ABC)
 
 ### Exercise 14  9.15 Record validation with awk
 
-Exercise on page 220  ·  Solution on page 229
+Exercise on page 222  ·  Solution on page 231
 
 Put a space in place of the first tab of the second record. Verify the line number and the exit status without changing the original file.
 
@@ -3017,7 +3017,7 @@ printf 'status=%d\n' "$?"
 
 ### Exercise 15  9.16 Pipeline checks and atomic rename
 
-Exercise on page 222  ·  Solution on page 230
+Exercise on page 223  ·  Solution on page 232
 
 Give `daily.sh` an empty file. Does the previous report still agree with `before.tsv`?
 
@@ -3032,7 +3032,7 @@ cmp before.tsv daily.tsv && echo unchanged
 
 ### Exercise 16  9.17 Parallel arrays and indexed arithmetic
 
-Exercise on page 223  ·  Solution on page 230
+Exercise on page 224  ·  Solution on page 232
 
 Reduce the second quantity to 59. Then restore 60 and change the last price to 2,502 cents. What happens in each run?
 

@@ -50,21 +50,21 @@ Keep `quotes.txt` in the working directory for the file input variation. The tes
 | 9.2 | 203 | Boolean operators and if expressions | [state.rs](examples/state.rs) |
 | 9.3 | 205 | Option returns and checked arithmetic | [amount.rs](examples/amount.rs) |
 | 9.4 | 206 | Arrays, vectors and loop control | [indices.rs](examples/indices.rs) |
-| 9.5 | 207 | Slice arguments and sliding windows | [windows.rs](examples/windows.rs) |
+| 9.5 | 208 | Slice arguments and sliding windows | [windows.rs](examples/windows.rs) |
 | 9.6 | 209 | Moves, copies and string borrowing | [symbol.rs](examples/symbol.rs) |
 | 9.7 | 210 | Mutable borrows and lifetime parameters | [borrow.rs](examples/borrow.rs) |
-| 9.8 | 211 | Struct definitions and impl blocks | [quote.rs](examples/quote.rs) |
+| 9.8 | 212 | Struct definitions and impl blocks | [quote.rs](examples/quote.rs) |
 | 9.9 | 213 | Result variants and match expressions | [errors.rs](examples/errors.rs) |
-| 9.10 | 214 | String parsing and error propagation | [parse.rs](examples/parse.rs) · [quotes.txt](examples/quotes.txt) |
+| 9.10 | 215 | String parsing and error propagation | [parse.rs](examples/parse.rs) · [quotes.txt](examples/quotes.txt) |
 | 9.11 | 216 | HashMap entries and key lookup | [counts.rs](examples/counts.rs) |
-| 9.12 | 217 | Iterator adapters and closures | [excess.rs](examples/excess.rs) |
-| 9.13 | 218 | Generic functions and trait bounds | [traits.rs](examples/traits.rs) |
-| 9.14 | 219 | Cargo packages, modules and unit tests | [modules.rs](examples/modules.rs) |
-| 9.15 | 221 | Thread communication with mpsc | [channel.rs](examples/channel.rs) |
-| 9.16 | 222 | Tuple patterns and optional state | [replay.rs](examples/replay.rs) |
-| 9.17 | 223 | Regression tests with assert_eq! | [replay_test.rs](examples/replay_test.rs) |
-| 9.18 | 225 | Checked arithmetic with try_fold | [shortfall.rs](examples/shortfall.rs) |
-| 9.19 | 226 | Compiler diagnostics for moved values | Text in the book |
+| 9.12 | 218 | Iterator adapters and closures | [excess.rs](examples/excess.rs) |
+| 9.13 | 219 | Generic functions and trait bounds | [traits.rs](examples/traits.rs) |
+| 9.14 | 220 | Cargo packages, modules and unit tests | [modules.rs](examples/modules.rs) |
+| 9.15 | 222 | Thread communication with mpsc | [channel.rs](examples/channel.rs) |
+| 9.16 | 223 | Tuple patterns and optional state | [replay.rs](examples/replay.rs) |
+| 9.17 | 225 | Regression tests with assert_eq! | [replay_test.rs](examples/replay_test.rs) |
+| 9.18 | 226 | Checked arithmetic with try_fold | [shortfall.rs](examples/shortfall.rs) |
+| 9.19 | 228 | Compiler diagnostics for moved values | Text in the book |
 
 ## Licenses
 

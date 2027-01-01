@@ -2946,7 +2946,7 @@ Use the program named in each exercise as your starting point. The excerpts show
 
 ### Exercise 1  9.1 Integer arithmetic with divmod()
 
-Exercise on page 203  ·  Solution on page 229
+Exercise on page 203  ·  Solution on page 231
 
 Give the buyer 65,035 cents. How many whole shares fit after the entry fee, how much remains and what profit survives both fees? Compound two separate gains of 2% as well.
 
@@ -2962,7 +2962,7 @@ print(f"{1.02 ** 2 - 1:.2%}")
 
 ### Exercise 2  9.2 String methods and Decimal conversion
 
-Exercise on page 204  ·  Solution on page 229
+Exercise on page 205  ·  Solution on page 231
 
 Check whether the input line contains `ABC`. Display the line with a quantity of eight, then inspect the original quantity.
 
@@ -2976,7 +2976,7 @@ print(line.split(",")[1])
 
 ### Exercise 3  9.3 Boolean expressions and None
 
-Exercise on page 206  ·  Solution on page 230
+Exercise on page 206  ·  Solution on page 232
 
 Remove the offer and pause the desk. Which message appears? Resume the desk while keeping the offer absent.
 
@@ -2990,7 +2990,7 @@ active = False
 
 ### Exercise 4  9.4 List slicing, copying and aliasing
 
-Exercise on page 207  ·  Solution on page 230
+Exercise on page 207  ·  Solution on page 232
 
 Store a bid of 53 and an offer of 54 as a tuple. Unpack both values, try to replace the first slot and make a tuple containing just the bid.
 
@@ -3007,7 +3007,7 @@ except TypeError:
 
 ### Exercise 5  9.5 Iteration with range() and for
 
-Exercise on page 208  ·  Solution on page 231
+Exercise on page 209  ·  Solution on page 233
 
 Use three closes of 100, 110 and 99. Compare the sum of the two returns with the compounded result.
 
@@ -3023,7 +3023,7 @@ print(f"{(1 + a) * (1 + b) - 1:.2%}")
 
 ### Exercise 6  9.6 Nested tests and loop termination
 
-Exercise on page 209  ·  Solution on page 231
+Exercise on page 210  ·  Solution on page 233
 
 Replace 47 with 49 and rerun both loops. Then move the gap to the start. What changes in each report?
 
@@ -3037,7 +3037,7 @@ path = [52, None, 49, 49, 51]
 
 ### Exercise 7  9.8 Type hints and keyword arguments
 
-Exercise on page 212  ·  Solution on page 231
+Exercise on page 212  ·  Solution on page 233
 
 Call `net_return(52, 50, 0.08)`. Explain the error and repair the call without changing the function.
 
@@ -3050,7 +3050,7 @@ print(f"{r:.2%}")
 
 ### Exercise 8  9.9 Comprehensions and strict zip()
 
-Exercise on page 213  ·  Solution on page 232
+Exercise on page 214  ·  Solution on page 234
 
 Omit the last size from the pairing. Restore it and reverse the names. Which error can `strict=True` detect?
 
@@ -3067,7 +3067,7 @@ print(list(pairs))
 
 ### Exercise 9  9.10 Exceptions and finite number checks
 
-Exercise on page 214  ·  Solution on page 232
+Exercise on page 215  ·  Solution on page 234
 
 Try `"inf"` and `"-1"` in place of `"oops"`. Where does each value fail the price check?
 
@@ -3083,7 +3083,7 @@ for raw in ["inf", "-1"]:
 
 ### Exercise 10  9.12 Instance state in a dataclass
 
-Exercise on page 216  ·  Solution on page 233
+Exercise on page 218  ·  Solution on page 235
 
 Value the account at 5,000 cents. Check its cash and compare it with a new account whose starting cash is zero. What would `other = desk` change?
 
@@ -3098,7 +3098,7 @@ print(other is desk)
 
 ### Exercise 11  9.13 Rolling iterators with deque and yield
 
-Exercise on page 218  ·  Solution on page 233
+Exercise on page 219  ·  Solution on page 235
 
 Ask for a window of five over the four observations. Compare `next(stream, None)` with a call that omits the fallback.
 
@@ -3115,7 +3115,7 @@ except StopIteration:
 
 ### Exercise 12  9.14 Module imports and unittest
 
-Exercise on page 219  ·  Solution on page 234
+Exercise on page 220  ·  Solution on page 236
 
 Change the expected loss of −200 to a gain of 200 in `test_pnl.py`. Run the tests and explain which sign to restore.
 
@@ -3127,7 +3127,7 @@ self.assertEqual(profit(2, 5100, 5000), -200)
 
 ### Exercise 13  9.16 DataFrame.shift and rolling windows
 
-Exercise on page 222  ·  Solution on page 234
+Exercise on page 223  ·  Solution on page 236
 
 Substitute `signal` for `held` in the profit calculation. Which dates now earn money? Explain the change and recover the original timing.
 
@@ -3142,7 +3142,7 @@ print((move * held).sum())
 
 ### Exercise 14  9.17 Generator functions and tuple state
 
-Exercise on page 223  ·  Solution on page 234
+Exercise on page 224  ·  Solution on page 236
 
 Set Monday's close to 5,000 cents. Which position changes and what happens to net profit?
 
@@ -3156,7 +3156,7 @@ print(rows[1], sum(row[2] for row in rows))
 
 ### Exercise 15  9.18 Regression tests with assert
 
-Exercise on page 224  ·  Solution on page 235
+Exercise on page 226  ·  Solution on page 237
 
 Change `>` to `>=` in `replay.py`. Why do the existing tests pass? Add a test that detects the error, then restore the strict rule.
 
@@ -3170,7 +3170,7 @@ assert rows[-1][1] is False
 
 ### Exercise 16  9.19 Closures and asynchronous generators
 
-Exercise on page 225  ·  Solution on page 235
+Exercise on page 227  ·  Solution on page 237
 
 Pass every price through the filter with `lambda p: True`. Rewrite `collect` to accumulate the accepted prices without retaining their history.
 
@@ -3189,7 +3189,7 @@ print(asyncio.run(collect(lambda p: True)))
 
 ### Exercise 17  9.20 Structural pattern matching and map()
 
-Exercise on page 227  ·  Solution on page 236
+Exercise on page 229  ·  Solution on page 238
 
 Set the second fill price to 2,502 cents. Compare an extra acknowledgment with a duplicate of the first fill. How much does each change the shortfall?
 

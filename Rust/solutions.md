@@ -3137,7 +3137,7 @@ Use the program named in each exercise as your starting point. The excerpts show
 
 ### Exercise 1  9.2 Boolean operators and if expressions
 
-Exercise on page 204  ·  Solution on page 228
+Exercise on page 205  ·  Solution on page 230
 
 Give `state.rs` a bid and ask of zero, then try 1005 on both sides. Why might equal prices lead to different labels?
 
@@ -3150,7 +3150,7 @@ let ask = 0_i64;
 
 ### Exercise 2  9.3 Option returns and checked arithmetic
 
-Exercise on page 206  ·  Solution on page 228
+Exercise on page 206  ·  Solution on page 230
 
 Change the last quantity in `amount.rs` from two to one. What does the final line print? Can the function tell its caller why it failed on the earlier input?
 
@@ -3162,7 +3162,7 @@ println!("{:?}", amount(i64::MAX, 1));
 
 ### Exercise 3  9.4 Arrays, vectors and loop control
 
-Exercise on page 207  ·  Solution on page 229
+Exercise on page 207  ·  Solution on page 231
 
 Print the retained positions in `indices.rs` in their original time order. Give the sequence of index and value pairs.
 
@@ -3176,7 +3176,7 @@ for i in indices {
 
 ### Exercise 4  9.5 Slice arguments and sliding windows
 
-Exercise on page 208  ·  Solution on page 229
+Exercise on page 209  ·  Solution on page 231
 
 Call `changes` in `windows.rs` with an empty slice. What is the difference between the result and a vector containing one zero?
 
@@ -3188,7 +3188,7 @@ println!("{:?}", changes(&[]));
 
 ### Exercise 5  9.6 Moves, copies and string borrowing
 
-Exercise on page 210  ·  Solution on page 229
+Exercise on page 210  ·  Solution on page 231
 
 Call `show(&original);` in `symbol.rs` just after assigning `original` to `record`. Explain the compiler's objection and let the two names own independent strings.
 
@@ -3201,7 +3201,7 @@ show(&original);
 
 ### Exercise 6  9.7 Mutable borrows and lifetime parameters
 
-Exercise on page 211  ·  Solution on page 230
+Exercise on page 212  ·  Solution on page 232
 
 Keep the maximum of the two prices in `borrow.rs` so it can still be printed after the correction. What happens to the original pair?
 
@@ -3214,7 +3214,7 @@ let before = *larger(&series[0],
 
 ### Exercise 7  9.8 Struct definitions and impl blocks
 
-Exercise on page 212  ·  Solution on page 230
+Exercise on page 213  ·  Solution on page 232
 
 Give `Quote::new` a bid of 1002 and an ask of 1001 in `quote.rs`. Explain the missing output and make the rejection visible.
 
@@ -3230,7 +3230,7 @@ if let Some(q) = Quote::new(1002, 1001) {
 
 ### Exercise 8  9.9 Result variants and match expressions
 
-Exercise on page 214  ·  Solution on page 230
+Exercise on page 214  ·  Solution on page 232
 
 Predict the three lines in `errors.rs`. Add the pair `(9, 9)` and explain which pattern processes it.
 
@@ -3242,7 +3242,7 @@ Use this array in the loop. The original cases print `Width 2`, `Bad price` and 
 
 ### Exercise 9  9.11 HashMap entries and key lookup
 
-Exercise on page 217  ·  Solution on page 231
+Exercise on page 217  ·  Solution on page 233
 
 Feed `counts.rs` two occurrences of DEF separated by XYZ. Keep the lookup order unchanged. Which symbol is absent?
 
@@ -3254,7 +3254,7 @@ Replace the first array with the one below. One occurrence of DEF brings the cou
 
 ### Exercise 10  9.12 Iterator adapters and closures
 
-Exercise on page 218  ·  Solution on page 231
+Exercise on page 219  ·  Solution on page 233
 
 Compute mean excess in `excess.rs` across all observations and then across breaches. How should the second calculation handle a sample with no breaches?
 
@@ -3269,7 +3269,7 @@ if !excess.is_empty() {
 
 ### Exercise 11  9.13 Generic functions and trait bounds
 
-Exercise on page 219  ·  Solution on page 231
+Exercise on page 220  ·  Solution on page 233
 
 Raise the limit in both calls to `wide` in `traits.rs` to three. Will the two implementations of `Width` agree at that boundary?
 
@@ -3282,7 +3282,7 @@ println!("{} {}", wide(&q, 3),
 
 ### Exercise 12  9.15 Thread communication with mpsc
 
-Exercise on page 222  ·  Solution on page 232
+Exercise on page 223  ·  Solution on page 234
 
 Append a zero to the input array in `channel.rs`. Make the receiver distinguish this run from the original even when the sum agrees.
 
@@ -3299,7 +3299,7 @@ println!("{count} {total}");
 
 ### Exercise 13  9.16 Tuple patterns and optional state
 
-Exercise on page 223  ·  Solution on page 232
+Exercise on page 224  ·  Solution on page 234
 
 Trace the accepted widths in `replay.rs`. Check the two changes and state how many sequence steps the last change covers.
 
@@ -3312,7 +3312,7 @@ assert_eq!(replay(&rows),
 
 ### Exercise 14  9.18 Checked arithmetic with try_fold
 
-Exercise on page 226  ·  Solution on page 233
+Exercise on page 227  ·  Solution on page 235
 
 Calculate the result of `cost` in `shortfall.rs` for the two fills and for an empty slice. How would you verify that the example covers 100 shares?
 

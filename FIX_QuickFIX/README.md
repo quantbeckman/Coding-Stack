@@ -77,26 +77,26 @@ The simulator accepts local connections. It requires no account.
 |---|---:|---|---|
 | Setup | 17 | First program | [tags.py](examples/tags.py) |
 | 9.1 | 203 | SOH delimiters and ASCII encoding | [wire.py](examples/wire.py) |
-| 9.2 | 204 | BodyLength and CheckSum validation | [verify.py](examples/verify.py) |
+| 9.2 | 205 | BodyLength and CheckSum validation | [verify.py](examples/verify.py) |
 | 9.3 | 206 | Session identifiers and MsgSeqNum | [fields/9-03.txt](examples/fields/9-03.txt) |
 | 9.4 | 207 | Logon, TestRequest and Heartbeat | [fields/9-04.txt](examples/fields/9-04.txt) |
 | 9.5 | 208 | NewOrderSingle fields and codes | Text in the book |
-| 9.6 | 209 | ExecutionReport events and order status | [fields/9-06.txt](examples/fields/9-06.txt) |
-| 9.7 | 210 | OrderCancelRequest and OrigClOrdID | [fields/9-07.txt](examples/fields/9-07.txt) |
-| 9.8 | 211 | ResendRequest and sequence recovery | [fields/9-08.txt](examples/fields/9-08.txt) |
-| 9.9 | 212 | ExecID deduplication and quantity checks | [ledger.py](examples/ledger.py) |
+| 9.6 | 210 | ExecutionReport events and order status | [fields/9-06.txt](examples/fields/9-06.txt) |
+| 9.7 | 211 | OrderCancelRequest and OrigClOrdID | [fields/9-07.txt](examples/fields/9-07.txt) |
+| 9.8 | 212 | ResendRequest and sequence recovery | [fields/9-08.txt](examples/fields/9-08.txt) |
+| 9.9 | 213 | ExecID deduplication and quantity checks | [ledger.py](examples/ledger.py) |
 | 9.10 | 214 | Replay tests and conflicting ExecIDs | [replay.py](examples/replay.py) |
 | 9.11 | 215 | QuickFIX session settings and FIX44.xml | [lab.cfg](examples/lab.cfg) · [FIX44.xml](examples/FIX44.xml) |
-| 9.12 | 216 | Typed FIX44::NewOrderSingle fields | [messages.hpp](examples/messages.hpp) |
+| 9.12 | 217 | Typed FIX44::NewOrderSingle fields | [messages.hpp](examples/messages.hpp) |
 | 9.13 | 218 | Partial fills in FIX44::ExecutionReport | [partial.hpp](examples/partial.hpp) |
-| 9.14 | 219 | QuickFIX application callbacks | [app.hpp](examples/app.hpp) |
-| 9.15 | 220 | FIX::Responder and message delivery | [link.hpp](examples/link.hpp) |
+| 9.14 | 220 | QuickFIX application callbacks | [app.hpp](examples/app.hpp) |
+| 9.15 | 221 | FIX::Responder and message delivery | [link.hpp](examples/link.hpp) |
 | 9.16 | 222 | Session logon and sendToTarget | [play.hpp](examples/play.hpp) |
-| 9.17 | 223 | SessionFactory and session ownership | [lab.cpp](examples/lab.cpp) |
-| 9.18 | 224 | Snapshot groups and incremental updates | [fields/9-18.txt](examples/fields/9-18.txt) |
-| 9.19 | 225 | LastQty and LastPx aggregation | [fields/9-19.txt](examples/fields/9-19.txt) |
-| 9.20 | 227 | Session and application message types | Text in the book |
-| 10 | 229 | Python and the QuickFIX/C++ connector | [Local broker lab](broker/README.md) |
+| 9.17 | 224 | SessionFactory and session ownership | [lab.cpp](examples/lab.cpp) |
+| 9.18 | 225 | Snapshot groups and incremental updates | [fields/9-18.txt](examples/fields/9-18.txt) |
+| 9.19 | 226 | LastQty and LastPx aggregation | [fields/9-19.txt](examples/fields/9-19.txt) |
+| 9.20 | 228 | Session and application message types | Text in the book |
+| 10 | 230 | Python and the QuickFIX/C++ connector | [Local broker lab](broker/README.md) |
 
 ## Licenses
 

@@ -3053,7 +3053,7 @@ Use the program named in each exercise as your starting point. The excerpts show
 
 ### Exercise 1  R expressions and assignment
 
-Exercise on page 17  ·  Solution on page 227
+Exercise on page 17  ·  Solution on page 228
 
 Change the share count to `5L` and inspect `gain` before and after recalculating it. Why are the answers different?
 
@@ -3068,7 +3068,7 @@ print(gain)
 
 ### Exercise 2  9.2 Offset subscripts and prod()
 
-Exercise on page 204  ·  Solution on page 227
+Exercise on page 204  ·  Solution on page 228
 
 Replace the second close by 110. Recompute the first two returns and compound them. What changes across all three intervals?
 
@@ -3084,7 +3084,7 @@ print(100 * (prod(1 + r) - 1))
 
 ### Exercise 3  9.5 Factors, lists and aggregate()
 
-Exercise on page 208  ·  Solution on page 228
+Exercise on page 208  ·  Solution on page 229
 
 Inspect `str(out)`, then move stock A from bank to tech. Recalculate both group means and the mean across all four stocks.
 
@@ -3099,7 +3099,7 @@ print(mean(d$ret))
 
 ### Exercise 4  9.9 List iteration with vapply() and lapply()
 
-Exercise on page 213  ·  Solution on page 228
+Exercise on page 213  ·  Solution on page 229
 
 Add a series C with two closes of 70. Which symbols satisfy the positive return test? Can we compare their returns over a common period?
 
@@ -3114,7 +3114,7 @@ print(names(series)[ans > 0])
 
 ### Exercise 5  9.12 Normal distributions and simulation
 
-Exercise on page 216  ·  Solution on page 229
+Exercise on page 217  ·  Solution on page 230
 
 Increase the simulation to 40,000 draws. How does the theoretical standard error change? Does `quantile` use the probability of falling below −2%?
 
@@ -3130,7 +3130,7 @@ print(quantile(x, 0.025))
 
 ### Exercise 6  9.14 Bootstrap estimates with sample.int()
 
-Exercise on page 219  ·  Solution on page 229
+Exercise on page 220  ·  Solution on page 230
 
 Draw six observations without replacement on every pass. What happens to the variation in the simulated means?
 
@@ -3147,7 +3147,7 @@ print(sd(b))
 
 ### Exercise 7  9.16 PDF graphics with plot() and par()
 
-Exercise on page 221  ·  Solution on page 230
+Exercise on page 222  ·  Solution on page 231
 
 Find wealth on January 7 and compare it with the starting value and the highest balance so far. Where does drawdown finish on January 8?
 
@@ -3163,7 +3163,7 @@ print(c(w[i + 1], dd[i + 1]))
 
 ### Exercise 8  9.18 Tests with stopifnot() and all.equal()
 
-Exercise on page 224  ·  Solution on page 230
+Exercise on page 225  ·  Solution on page 231
 
 Lower the last close from 102 to 98. Compare the last signal, the five realized strategy returns and the final balance.
 
@@ -3181,7 +3181,7 @@ print(100 * prod(1 + revised))
 
 ### Exercise 9  9.19 Vectorized functions over data frames
 
-Exercise on page 225  ·  Solution on page 231
+Exercise on page 226  ·  Solution on page 232
 
 How many shares must move from the second fill to the first to bring shortfall to zero? Check both quantities and the resulting cost.
 

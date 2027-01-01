@@ -3143,7 +3143,7 @@ Use the program named in each exercise as your starting point. The excerpts show
 
 ### Exercise 1  9.1 CREATE TABLE and INSERT INTO
 
-Exercise on page 203  ·  Solution on page 228
+Exercise on page 203  ·  Solution on page 230
 
 Try to insert `ALFA` again. How many assets remain? What key could distinguish instruments that share a symbol?
 
@@ -3156,7 +3156,7 @@ SELECT COUNT(*) FROM asset;
 
 ### Exercise 2  9.3 WHERE, ORDER BY and LIMIT
 
-Exercise on page 206  ·  Solution on page 228
+Exercise on page 206  ·  Solution on page 230
 
 Move the first eligible day to January 6. Which row slips back into the result if you remove the parentheses around the volume test?
 
@@ -3173,7 +3173,7 @@ ORDER BY day DESC, symbol LIMIT 3;
 
 ### Exercise 3  9.4 CASE expressions and NULL comparisons
 
-Exercise on page 207  ·  Solution on page 229
+Exercise on page 207  ·  Solution on page 231
 
 Display zero wherever ALFA volume is missing. Which dates now look alike, and how would that replacement affect the mean?
 
@@ -3187,7 +3187,7 @@ ORDER BY day;
 
 ### Exercise 4  9.5 GROUP BY and aggregate functions
 
-Exercise on page 208  ·  Solution on page 229
+Exercise on page 209  ·  Solution on page 231
 
 Add a count of days with positive volume to each group. Preserve every row used for the other measures.
 
@@ -3200,7 +3200,7 @@ SUM(CASE WHEN vol > 0 THEN 1 ELSE 0 END)
 
 ### Exercise 5  9.6 LEFT JOIN and aggregate counts
 
-Exercise on page 209  ·  Solution on page 230
+Exercise on page 210  ·  Solution on page 232
 
 Count matching closes on January 5 alone. Keep an entry for each instrument in the catalog.
 
@@ -3216,7 +3216,7 @@ GROUP BY a.symbol ORDER BY a.symbol;
 
 ### Exercise 6  9.8 UNION ALL and duplicate detection
 
-Exercise on page 212  ·  Solution on page 230
+Exercise on page 212  ·  Solution on page 232
 
 Use `EXCEPT` to identify catalog symbols without any close. Why does this check miss a gap in BETA?
 
@@ -3230,7 +3230,7 @@ SELECT symbol FROM bar;
 
 ### Exercise 7  9.10 Window aggregates over prior rows
 
-Exercise on page 214  ·  Solution on page 231
+Exercise on page 215  ·  Solution on page 233
 
 Reconstruct the prior mean for BETA on January 7. Does the window cover the two preceding sessions on the exercise calendar?
 
@@ -3244,7 +3244,7 @@ ORDER BY day DESC LIMIT 2;
 
 ### Exercise 8  9.12 Recursive CTEs with ROW_NUMBER
 
-Exercise on page 216  ·  Solution on page 231
+Exercise on page 217  ·  Solution on page 233
 
 Run the recursive balance calculation for BETA. What path does an initial 100 follow, and why does the recursion stop?
 
@@ -3256,7 +3256,7 @@ FROM returns WHERE symbol = 'BETA'
 
 ### Exercise 9  9.14 Correlated timestamp lookups
 
-Exercise on page 218  ·  Solution on page 231
+Exercise on page 220  ·  Solution on page 233
 
 Move the January 6 cutoff to 09:00. Compare a decision that includes the release at that instant with one taken before it is processed.
 
@@ -3271,7 +3271,7 @@ ORDER BY known DESC LIMIT 1;
 
 ### Exercise 10  9.15 CREATE INDEX and query plans
 
-Exercise on page 219  ·  Solution on page 232
+Exercise on page 221  ·  Solution on page 234
 
 Compare the query plans for extracting the year and month and for testing a range of dates. Keep the `by_day` index in place.
 
@@ -3289,7 +3289,7 @@ WHERE day >= '2027-01-01'
 
 ### Exercise 11  9.17 Parent and child table definitions
 
-Exercise on page 222  ·  Solution on page 232
+Exercise on page 224  ·  Solution on page 234
 
 Join the orders to their fills before grouping. What quantity would a sum of the ALFA order sizes suggest?
 
@@ -3304,7 +3304,7 @@ ORDER BY o.id, f.ticket;
 
 ### Exercise 12  9.19 SQL assertions within transactions
 
-Exercise on page 224  ·  Solution on page 233
+Exercise on page 226  ·  Solution on page 235
 
 Test the report for repeated order identifiers and for missing orders. Could a comparison of row counts detect both faults together?
 
@@ -3319,7 +3319,7 @@ EXCEPT SELECT id FROM report;
 
 ### Exercise 13  9.20 Chained CTEs and aggregate expressions
 
-Exercise on page 226  ·  Solution on page 233
+Exercise on page 228  ·  Solution on page 235
 
 Split the last fill into two purchases of 30 shares at the same price. Recalculate the shortfall in cents and basis points.
 

@@ -44,26 +44,26 @@ Run `python3 -m unittest test_pnl` and `python3 check_replay.py` from the same d
 |---|---:|---|---|
 | Setup | 16 | First program | [trade.py](examples/trade.py) |
 | 9.1 | 202 | Integer arithmetic with divmod() | [lots.py](examples/lots.py) |
-| 9.2 | 203 | String methods and Decimal conversion | [parse.py](examples/parse.py) |
+| 9.2 | 204 | String methods and Decimal conversion | [parse.py](examples/parse.py) |
 | 9.3 | 205 | Boolean expressions and None | [decision.py](examples/decision.py) |
 | 9.4 | 206 | List slicing, copying and aliasing | [closes.py](examples/closes.py) |
-| 9.5 | 207 | Iteration with range() and for | [returns.py](examples/returns.py) |
-| 9.6 | 208 | Nested tests and loop termination | [breach.py](examples/breach.py) |
-| 9.7 | 209 | Set membership and dictionary updates | [positions.py](examples/positions.py) |
-| 9.8 | 210 | Type hints and keyword arguments | [measure.py](examples/measure.py) |
-| 9.9 | 212 | Comprehensions and strict zip() | [pairing.py](examples/pairing.py) |
-| 9.10 | 213 | Exceptions and finite number checks | [quality.py](examples/quality.py) |
-| 9.11 | 214 | Path objects, CSV and datetime | [clock.py](examples/clock.py) |
-| 9.12 | 215 | Instance state in a dataclass | [ledger.py](examples/ledger.py) |
-| 9.13 | 217 | Rolling iterators with deque and yield | [window.py](examples/window.py) |
-| 9.14 | 218 | Module imports and unittest | [pnl.py](examples/pnl.py) · [test_pnl.py](examples/test_pnl.py) |
-| 9.15 | 219 | NumPy arrays and vector operations | [vectors.py](examples/vectors.py) |
-| 9.16 | 221 | DataFrame.shift and rolling windows | [sessions.py](examples/sessions.py) |
-| 9.17 | 222 | Generator functions and tuple state | [replay.py](examples/replay.py) |
-| 9.18 | 223 | Regression tests with assert | [check_replay.py](examples/check_replay.py) |
-| 9.19 | 224 | Closures and asynchronous generators | [feed.py](examples/feed.py) |
-| 9.20 | 226 | Structural pattern matching and map() | [shortfall.py](examples/shortfall.py) |
-| 9.21 | 227 | Python operators and built-in types | Text in the book |
+| 9.5 | 208 | Iteration with range() and for | [returns.py](examples/returns.py) |
+| 9.6 | 209 | Nested tests and loop termination | [breach.py](examples/breach.py) |
+| 9.7 | 210 | Set membership and dictionary updates | [positions.py](examples/positions.py) |
+| 9.8 | 211 | Type hints and keyword arguments | [measure.py](examples/measure.py) |
+| 9.9 | 213 | Comprehensions and strict zip() | [pairing.py](examples/pairing.py) |
+| 9.10 | 214 | Exceptions and finite number checks | [quality.py](examples/quality.py) |
+| 9.11 | 215 | Path objects, CSV and datetime | [clock.py](examples/clock.py) |
+| 9.12 | 216 | Instance state in a dataclass | [ledger.py](examples/ledger.py) |
+| 9.13 | 218 | Rolling iterators with deque and yield | [window.py](examples/window.py) |
+| 9.14 | 219 | Module imports and unittest | [pnl.py](examples/pnl.py) · [test_pnl.py](examples/test_pnl.py) |
+| 9.15 | 221 | NumPy arrays and vector operations | [vectors.py](examples/vectors.py) |
+| 9.16 | 222 | DataFrame.shift and rolling windows | [sessions.py](examples/sessions.py) |
+| 9.17 | 223 | Generator functions and tuple state | [replay.py](examples/replay.py) |
+| 9.18 | 225 | Regression tests with assert | [check_replay.py](examples/check_replay.py) |
+| 9.19 | 226 | Closures and asynchronous generators | [feed.py](examples/feed.py) |
+| 9.20 | 227 | Structural pattern matching and map() | [shortfall.py](examples/shortfall.py) |
+| 9.21 | 229 | Python operators and built-in types | Text in the book |
 
 ## Licenses
 
